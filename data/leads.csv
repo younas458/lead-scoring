@@ -1,0 +1,1001 @@
+lead_id,company_size,industry,job_title,budget_usd,source,pages_visited,time_on_site_min,email_opens,urgency,inquiry_message,qualified
+L0001,88.0,E-commerce,Director,2000,Organic Search,1,6.0,2,high,"Hey there, just researching options. Thanks!",1
+L0002,25.0,Finance,Director,0,LinkedIn,1,1.0,1,high,"Hi team, need a demo this week.",1
+L0003,163.0,E-commerce,VP,0,Content Download,13,5.0,1,medium,"To whom it may concern, following up on a previous conversation. Let me know next steps.",1
+L0004,1807.0,SaaS,Manager,500,LinkedIn,1,10.5,5,low,,1
+L0005,68.0,Retail,Director,500,LinkedIn,1,4.9,0,high,"Hello, just researching options.",0
+L0006,497.0,Real Estate,VP,0,Content Download,3,1.2,0,low,"To whom it may concern, want to understand pricing tiers.",0
+L0007,230.0,Manufacturing,VP,0,Webinar,5,2.5,2,medium,"Hello, we are looking to purchase. Appreciate your time.",1
+L0008,,Education,Individual Contributor,0,Paid Ads,1,1.0,0,high,"Hello, no budget allocated right now. Thanks!",0
+L0009,2242.0,Education,Individual Contributor,0,LinkedIn,6,6.8,1,low,"Hi team, interested in learning more. Appreciate your time.",1
+L0010,72.0,E-commerce,VP,0,Paid Ads,11,1.2,2,high,"Hey there, just browsing.",1
+L0011,69.0,Manufacturing,C-Level,0,LinkedIn,2,0.2,2,low,"To whom it may concern, interested in learning more.",1
+L0012,568.0,E-commerce,Manager,2000,Organic Search,7,1.2,0,low,"Hi team, checking feature compatibility.",1
+L0013,5.0,Manufacturing,Team Lead,0,Organic Search,4,1.5,1,low,   ,0
+L0014,202.0,SaaS,VP,0,Content Download,9,3.0,1,medium,"Hey there, curious about your product. Let me know next steps.",0
+L0015,634.0,Finance,Director,0,Content Download,3,0.2,0,medium,"To whom it may concern, ready to buy. Looking forward to hearing back.",1
+L0016,177.0,Logistics,Manager,0,Webinar,4,5.7,2,low,"Hello, urgent requirement. Looking forward to hearing back.",1
+L0017,7657.0,Education,Individual Contributor,2000,LinkedIn,3,2.0,0,medium,"Hey there, comparing vendors and want pricing. Let me know next steps.",1
+L0018,9452.0,Other,C-Level,500,Content Download,2,10.2,3,high,"Hello, want to understand pricing tiers. Thanks!",1
+L0019,234.0,Logistics,VP,2000,LinkedIn,18,0.5,4,low,"Hey there, looking to switch from our current provider.",1
+L0020,2009.0,Finance,Individual Contributor,0,LinkedIn,4,4.8,2,low,"Hi team, evaluating this for our team. Thanks!",1
+L0021,999999.0,SaaS,Team Lead,0,Organic Search,1,5.2,1,medium,"To whom it may concern, just browsing. Looking forward to hearing back.",1
+L0022,5.0,E-commerce,Team Lead,0,Webinar,14,2.2,2,medium,"Hey there, comparing vendors and want pricing. Thanks!",1
+L0023,9075.0,Logistics,Director,500,Organic Search,1,2.4,2,high,"To whom it may concern, maybe next year. Thanks!",1
+L0024,23.0,Manufacturing,VP,0,Organic Search,1,5.8,2,medium,"Hello, want to understand pricing tiers.",1
+L0025,71.0,Retail,C-Level,2000,Referral,3,2.1,2,low,"To whom it may concern, evaluating this for our team.",0
+L0026,191.0,Real Estate,Manager,500,Content Download,1,9.7,1,low,"Hello, urgent requirement. Thanks!",1
+L0027,5.0,Retail,Manager,0,Content Download,1,5.1,1,medium,"Hi team, checking feature compatibility. Let me know next steps.",0
+L0028,21.0,E-commerce,Other,10000,Referral,1,4.5,3,high,"Hello, student working on a project. Appreciate your time.",1
+L0029,2004.0,Other,Individual Contributor,500,Referral,1,7.1,0,low,"To whom it may concern, not sure if we need this yet. Appreciate your time.",0
+L0030,68.0,Other,Team Lead,0,Cold Outreach,6,4.7,0,medium,"Hey there, can we schedule a call this week.",0
+L0031,86.0,SaaS,VP,0,Organic Search,5,2.9,0,low,"Hey there, not sure if we need this yet. Looking forward to hearing back.",1
+L0032,7597.0,E-commerce,Individual Contributor,0,Content Download,17,4.2,1,high,"To whom it may concern, evaluating this for our team. Thanks!",1
+L0033,1688.0,Logistics,C-Level,0,Referral,1,0.4,0,medium,"Hey there, just researching options.",1
+L0034,28.0,Healthcare,Other,0,Organic Search,14,0.2,3,medium,"Hi team, not the right time for us. Looking forward to hearing back.",0
+L0035,215.0,Retail,Team Lead,0,LinkedIn,9,0.2,3,medium,"Hello, comparing vendors and want pricing. Looking forward to hearing back.",1
+L0036,166.0,Healthcare,Team Lead,150000,LinkedIn,1,5.0,1,high,"Hi team, not the right time for us.",0
+L0037,627.0,Education,Student,0,Content Download,1,0.2,3,medium,"Hi team, checking feature compatibility. Let me know next steps.",0
+L0038,20.0,Education,Other,10000,Event,3,4.4,2,medium,"Hello, our budget is approved. Let me know next steps.",0
+L0039,178.0,Finance,Manager,2000,Organic Search,4,2.2,3,medium,"Hi team, not sure if we need this yet. Appreciate your time.",1
+L0040,628.0,E-commerce,VP,0,Organic Search,1,2.7,1,high,"Hello, following up on a previous conversation. Thanks!",1
+L0041,575.0,Logistics,Student,50000,Organic Search,10,2.0,1,high,"Hello, following up on a previous conversation. Looking forward to hearing back.",1
+L0042,4.0,Retail,Director,0,Organic Search,4,0.6,2,medium,"Hello, looking to switch from our current provider.",1
+L0043,4.0,Finance,Director,0,Organic Search,1,1.9,0,low,"To whom it may concern, evaluating this for our team. Looking forward to hearing back.",0
+L0044,166.0,Logistics,VP,50000,Paid Ads,6,4.1,0,low,"To whom it may concern, following up on a previous conversation. Let me know next steps.",1
+L0045,189.0,Finance,Individual Contributor,0,Organic Search,1,3.7,3,medium,"Hi team, want to understand pricing tiers. Looking forward to hearing back.",0
+L0046,4.0,SaaS,Manager,0,Organic Search,8,2.7,3,medium,"Hello, following up on a previous conversation.",0
+L0047,63.0,Finance,Manager,0,LinkedIn,3,1.3,2,low,"Hi team, we are looking to purchase. Let me know next steps.",1
+L0048,21.0,Finance,Manager,0,Referral,16,0.4,4,low,"Hi team, not sure if we need this yet. Looking forward to hearing back.",0
+L0049,205.0,E-commerce,Individual Contributor,0,Organic Search,1,1.7,1,low,"Hello, following up on a previous conversation. Looking forward to hearing back.",1
+L0050,75.0,Logistics,Manager,0,Organic Search,1,13.8,2,medium,"Hello, curious about your product.",0
+L0051,72.0,Other,Student,0,Content Download,13,0.4,2,low,"Hello, can you send more information. Appreciate your time.",1
+L0052,528.0,Real Estate,Director,0,Content Download,4,2.2,2,high,"Hi team, want to understand pricing tiers. Let me know next steps.",1
+L0053,69.0,Real Estate,Director,2000,Content Download,1,2.4,2,high,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0054,202.0,Logistics,Director,10000,Paid Ads,1,4.1,0,medium,"Hi team, just researching options. Let me know next steps.",0
+L0055,28.0,Real Estate,Individual Contributor,0,Organic Search,2,4.8,0,low,"Hi team, just browsing. Thanks!",0
+L0056,67.0,Finance,Director,0,Content Download,3,1.5,2,medium,"To whom it may concern, want to understand pricing tiers. Thanks!",1
+L0057,5.0,Real Estate,Team Lead,2000,Content Download,4,0.5,2,medium,"Hey there, student working on a project. Appreciate your time.",1
+L0058,9084.0,Finance,Student,0,Content Download,2,2.7,1,low,"To whom it may concern, not sure if we need this yet.",1
+L0059,23.0,E-commerce,Student,0,Paid Ads,1,4.0,1,medium,"Hi team, we are looking to purchase. Let me know next steps.",0
+L0060,1889.0,Finance,C-Level,2000,Webinar,1,9.7,0,medium,"To whom it may concern, need a demo this week. Appreciate your time.",0
+L0061,77.0,Logistics,Individual Contributor,0,Paid Ads,9,0.7,0,low,"To whom it may concern, want to understand pricing tiers. Let me know next steps.",0
+L0062,75.0,Healthcare,Manager,0,LinkedIn,1,0.6,3,medium,"Hi team, checking feature compatibility. Appreciate your time.",1
+L0063,27.0,Manufacturing,Director,0,Paid Ads,4,0.2,0,high,"Hey there, can we schedule a call this week. Appreciate your time.",1
+L0064,27.0,Retail,Manager,10000,Webinar,1,1.0,1,low,"Hello, can we schedule a call this week. Thanks!",1
+L0065,25.0,Manufacturing,Individual Contributor,0,Content Download,1,0.9,2,medium,"Hi team, want to understand pricing tiers.",0
+L0066,8843.0,Retail,Individual Contributor,0,Referral,8,4.8,1,low,"Hey there, interested in learning more. Let me know next steps.",1
+L0067,21.0,SaaS,Manager,150000,Organic Search,1,0.2,1,medium,"Hello, can we schedule a call this week. Let me know next steps.",1
+L0068,20.0,Retail,Student,0,Content Download,3,2.8,1,high,"Hello, interested in learning more. Let me know next steps.",0
+L0069,61.0,Other,Individual Contributor,0,Organic Search,3,0.8,1,low,"Hello, not sure if we need this yet. Appreciate your time.",0
+L0070,234.0,E-commerce,C-Level,0,Paid Ads,3,0.2,2,high,"Hi team, comparing vendors and want pricing.",1
+L0071,598.0,E-commerce,Director,500,Content Download,6,3.6,1,low,"Hey there, looking to switch from our current provider. Looking forward to hearing back.",1
+L0072,86.0,Finance,Team Lead,10000,Webinar,7,0.9,1,high,"Hello, just browsing. Looking forward to hearing back.",1
+L0073,702.0,Real Estate,Team Lead,0,Content Download,1,3.6,4,high,"Hey there, student working on a project. Appreciate your time.",1
+L0074,178.0,Education,VP,0,Webinar,1,3.9,0,low,"Hi team, interested in learning more. Appreciate your time.",0
+L0075,26.0,Other,Director,2000,Organic Search,8,0.2,5,high,"Hi team, following up on a previous conversation. Let me know next steps.",1
+L0076,8858.0,Retail,Manager,0,Webinar,1,0.4,1,low,"Hey there, comparing vendors and want pricing. Thanks!",1
+L0077,5.0,Education,Manager,0,Webinar,1,9.0,1,medium,"Hello, not sure if we need this yet. Looking forward to hearing back.",0
+L0078,29.0,Manufacturing,Student,0,LinkedIn,3,2.2,1,low,"To whom it may concern, need a demo this week.",0
+L0079,61.0,Manufacturing,Student,50000,Event,1,1.5,2,high,"Hi team, decision maker here.",1
+L0080,167.0,Manufacturing,VP,0,Content Download,12,5.9,3,medium,"Hello, interested in learning more. Looking forward to hearing back.",1
+L0081,599.0,E-commerce,Director,0,Webinar,1,5.7,2,high,"Hello, interested in learning more. Looking forward to hearing back.",1
+L0082,2237.0,Manufacturing,Individual Contributor,50000,Webinar,7,3.6,3,high,"Hey there, curious about your product. Thanks!",1
+L0083,510.0,Manufacturing,Individual Contributor,0,Organic Search,6,5.4,1,low,"To whom it may concern, following up on a previous conversation. Looking forward to hearing back.",0
+L0084,203.0,SaaS,Individual Contributor,0,LinkedIn,13,1.3,2,high,"To whom it may concern, not sure if we need this yet. Looking forward to hearing back.",1
+L0085,27.0,SaaS,Team Lead,0,Paid Ads,3,0.2,4,high,"Hey there, we are looking to purchase. Thanks!",1
+L0086,68.0,Manufacturing,Manager,500,Organic Search,6,3.5,0,low,"To whom it may concern, student working on a project.",0
+L0087,29.0,Real Estate,Manager,0,Content Download,2,3.1,1,high,"Hi team, following up on a previous conversation. Let me know next steps.",1
+L0088,5.0,E-commerce,Individual Contributor,0,Referral,13,0.6,5,low,"Hi team, need a demo this week. Looking forward to hearing back.",0
+L0089,223.0,Other,VP,0,Organic Search,4,1.7,0,medium,"Hello, decision maker here. Appreciate your time.",0
+L0090,24.0,Healthcare,VP,0,Referral,2,2.7,1,high,"Hey there, just researching options. Looking forward to hearing back.",1
+L0091,63.0,SaaS,Other,0,Organic Search,2,2.9,2,low,"Hello, evaluating this for our team. Thanks!",1
+L0092,4.0,E-commerce,Team Lead,0,Webinar,6,0.7,0,low,"To whom it may concern, evaluating this for our team.",0
+L0093,5.0,Healthcare,Manager,0,Webinar,8,3.8,2,low,"Hello, curious about your product. Thanks!",0
+L0094,202.0,Real Estate,VP,0,Paid Ads,1,6.2,0,high,"Hello, interested in learning more. Looking forward to hearing back.",1
+L0095,638.0,Real Estate,Team Lead,0,Webinar,1,16.8,2,medium,"Hey there, comparing vendors and want pricing. Thanks!",1
+L0096,582.0,E-commerce,Manager,0,Event,1,6.1,2,medium,"Hi team, maybe next year. Appreciate your time.",0
+L0097,68.0,Finance,Director,50000,LinkedIn,3,4.0,0,medium,"To whom it may concern, curious about your product. Looking forward to hearing back.",0
+L0098,28.0,Manufacturing,Director,0,Content Download,2,2.2,1,low,"Hello, want to understand pricing tiers. Let me know next steps.",0
+L0099,26.0,Finance,Individual Contributor,0,Organic Search,14,1.8,1,low,"Hey there, checking feature compatibility. Looking forward to hearing back.",0
+L0100,26.0,E-commerce,Director,0,Organic Search,5,3.3,3,high,"Hey there, our budget is approved.",1
+L0101,20.0,Real Estate,Student,0,Organic Search,1,1.8,2,low,"Hey there, decision maker here. Let me know next steps.",0
+L0102,74.0,E-commerce,C-Level,0,Paid Ads,4,0.7,2,medium,"Hello, evaluating this for our team.",0
+L0103,26.0,Manufacturing,Team Lead,50000,Referral,3,6.1,1,high,"Hi team, just researching options.",0
+L0104,79.0,Real Estate,Team Lead,0,Event,1,11.3,3,medium,"Hey there, just browsing. Appreciate your time.",0
+L0105,26.0,Other,Individual Contributor,10000,Referral,6,0.4,1,low,"Hi team, following up on a previous conversation. Appreciate your time.",1
+L0106,67.0,Other,Director,0,Organic Search,3,3.3,2,high,"Hey there, want to understand pricing tiers. Let me know next steps.",0
+L0107,4.0,Real Estate,Manager,0,LinkedIn,3,2.8,4,low,"Hello, we are looking to purchase. Looking forward to hearing back.",1
+L0108,1648.0,Real Estate,VP,500,Referral,1,1.0,2,low,"Hey there, interested in learning more.",1
+L0109,24.0,Education,Director,0,Webinar,1,2.2,1,medium,"Hey there, ready to buy.",0
+L0110,163.0,Manufacturing,Team Lead,150000,Content Download,8,0.8,0,medium,"Hey there, checking feature compatibility. Appreciate your time.",1
+L0111,1882.0,Manufacturing,Individual Contributor,0,Paid Ads,6,1.7,1,medium,"Hello, following up on a previous conversation. Thanks!",0
+L0112,1773.0,Real Estate,C-Level,0,LinkedIn,3,2.4,1,medium,"Hello, checking feature compatibility.",0
+L0113,5.0,Other,Manager,0,Webinar,4,14.2,0,low,"To whom it may concern, no budget allocated right now.",0
+L0114,5.0,SaaS,Manager,0,Paid Ads,1,0.2,1,high,"Hey there, our budget is approved. Thanks!",0
+L0115,2120.0,Real Estate,Manager,0,Paid Ads,4,15.4,3,low,"Hey there, following up on a previous conversation. Appreciate your time.",0
+L0116,4.0,Logistics,Team Lead,500,Cold Outreach,10,0.8,1,high,"Hello, can you send more information.",0
+L0117,2016.0,Logistics,Individual Contributor,0,Organic Search,6,4.6,1,low,"Hi team, need a demo this week. Looking forward to hearing back.",0
+L0118,184.0,Retail,Manager,0,LinkedIn,2,7.6,3,high,"Hi team, urgent requirement. Thanks!",0
+L0119,86.0,Manufacturing,Individual Contributor,10000,Paid Ads,1,1.5,0,medium,"Hello, want to understand pricing tiers. Thanks!",0
+L0120,5.0,SaaS,Team Lead,500,Cold Outreach,1,2.1,1,low,"Hello, we are looking to purchase. Appreciate your time.",1
+L0121,5.0,Other,Other,0,Referral,1,2.1,1,medium,"To whom it may concern, ready to buy. Appreciate your time.",1
+L0122,5.0,Other,VP,0,Event,1,3.6,2,low,"To whom it may concern, want to understand pricing tiers. Appreciate your time.",1
+L0123,164.0,Real Estate,Other,0,Content Download,3,1.1,2,low,"Hello, curious about your product. Let me know next steps.",0
+L0124,84.0,E-commerce,C-Level,10000,Referral,2,0.2,1,low,"Hello, checking feature compatibility. Thanks!",1
+L0125,4.0,Retail,Other,10000,Referral,1,2.4,2,medium,"Hi team, can we schedule a call this week.",1
+L0126,71.0,Finance,Individual Contributor,0,Content Download,12,4.6,1,medium,"To whom it may concern, ready to buy. Thanks!",0
+L0127,5.0,Logistics,Team Lead,0,Webinar,9,3.0,1,medium,"Hey there, decision maker here. Appreciate your time.",0
+L0128,4.0,Other,VP,0,Organic Search,12,4.0,1,low,"To whom it may concern, not the right time for us.",0
+L0129,21.0,Logistics,Team Lead,0,Cold Outreach,1,0.2,0,high,"To whom it may concern, need a demo this week. Appreciate your time.",1
+L0130,21.0,Manufacturing,Team Lead,10000,LinkedIn,1,10.4,3,medium,"Hey there, curious about your product.",0
+L0131,170.0,Logistics,Student,0,Paid Ads,1,1.7,3,low,"Hey there, comparing vendors and want pricing. Appreciate your time.",1
+L0132,686.0,E-commerce,Director,50000,Cold Outreach,2,5.5,3,medium,"Hello, no budget allocated right now. Looking forward to hearing back.",0
+L0133,4.0,Education,Individual Contributor,0,Content Download,1,2.1,3,medium,"Hi team, urgent requirement. Thanks!",0
+L0134,220.0,Healthcare,Manager,0,Organic Search,1,3.9,1,medium,"To whom it may concern, curious about your product. Thanks!",0
+L0135,218.0,Finance,Manager,0,Cold Outreach,3,0.2,1,medium,"To whom it may concern, ready to buy. Appreciate your time.",1
+L0136,4.0,Education,Manager,150000,Referral,5,6.5,2,medium,"To whom it may concern, decision maker here. Appreciate your time.",1
+L0137,83.0,SaaS,Team Lead,0,Referral,4,0.2,2,medium,"To whom it may concern, curious about your product. Appreciate your time.",0
+L0138,62.0,Other,Manager,0,Cold Outreach,4,4.7,2,low,"To whom it may concern, interested in learning more. Appreciate your time.",1
+L0139,25.0,SaaS,Student,150000,LinkedIn,2,3.0,1,medium,"Hey there, just browsing. Appreciate your time.",1
+L0140,23.0,Real Estate,C-Level,0,Organic Search,7,1.0,1,high,"Hello, decision maker here. Appreciate your time.",1
+L0141,2273.0,Finance,Individual Contributor,0,Referral,2,0.4,0,medium,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0142,26.0,SaaS,Individual Contributor,0,Webinar,12,0.2,0,low,"Hey there, looking to switch from our current provider. Appreciate your time.",1
+L0143,1799.0,Healthcare,Individual Contributor,0,Referral,5,0.2,1,low,"Hello, can you send more information.",0
+L0144,28.0,Retail,Team Lead,0,Event,3,8.3,0,medium,"To whom it may concern, we are looking to purchase.",0
+L0145,7220.0,Other,Team Lead,0,Referral,14,2.8,1,low,"Hi team, we are looking to purchase. Appreciate your time.",1
+L0146,63.0,Healthcare,VP,10000,Webinar,3,0.3,1,low,"Hello, can you send more information. Let me know next steps.",0
+L0147,196.0,Manufacturing,Team Lead,0,LinkedIn,1,2.2,2,high,"Hey there, looking to switch from our current provider. Thanks!",1
+L0148,604.0,Logistics,Individual Contributor,0,Content Download,8,0.8,3,low,"Hey there, evaluating this for our team. Appreciate your time.",0
+L0149,74.0,Manufacturing,Team Lead,0,Content Download,1,4.5,1,medium,"Hey there, looking to switch from our current provider. Let me know next steps.",0
+L0150,575.0,Logistics,Director,2000,Webinar,6,1.1,2,high,"Hi team, we are looking to purchase. Looking forward to hearing back.",1
+L0151,28.0,Finance,Manager,0,LinkedIn,1,6.4,3,high,"Hi team, not sure if we need this yet. Let me know next steps.",0
+L0152,64.0,Finance,Team Lead,0,LinkedIn,5,6.6,0,medium,"Hi team, comparing vendors and want pricing.",0
+L0153,609.0,Healthcare,Manager,500,Content Download,2,1.3,2,low,"Hello, curious about your product. Appreciate your time.",0
+L0154,82.0,E-commerce,Manager,2000,Content Download,2,11.6,1,medium,"Hello, following up on a previous conversation. Appreciate your time.",1
+L0155,4.0,Manufacturing,Individual Contributor,0,Paid Ads,4,3.6,1,low,"Hello, urgent requirement.",0
+L0156,2212.0,Other,Director,2000,Content Download,4,2.5,0,medium,"Hello, interested in learning more. Looking forward to hearing back.",0
+L0157,71.0,E-commerce,Manager,0,Organic Search,5,7.5,2,high,"Hey there, just researching options.",1
+L0158,1690.0,Real Estate,VP,2000,Paid Ads,1,1.9,1,low,"Hello, looking to switch from our current provider. Let me know next steps.",1
+L0159,5.0,Other,Team Lead,2000,Content Download,1,0.2,1,low,"Hi team, want to understand pricing tiers. Looking forward to hearing back.",0
+L0160,169.0,Other,Student,0,Webinar,7,6.3,2,low,"Hi team, interested in learning more. Looking forward to hearing back.",0
+L0161,231.0,Retail,Team Lead,0,LinkedIn,3,3.6,1,low,"Hey there, checking feature compatibility. Let me know next steps.",0
+L0162,219.0,Retail,Team Lead,0,Organic Search,1,1.3,1,low,"Hi team, urgent requirement. Appreciate your time.",0
+L0163,24.0,Logistics,Team Lead,0,Paid Ads,1,2.2,0,low,"To whom it may concern, ready to buy. Looking forward to hearing back.",0
+L0164,68.0,Logistics,VP,500,LinkedIn,1,1.3,2,medium,"To whom it may concern, student working on a project. Thanks!",1
+L0165,23.0,Retail,Manager,0,Content Download,5,2.8,3,low,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0166,4.0,Real Estate,Manager,0,Organic Search,2,4.2,0,low,"Hey there, following up on a previous conversation. Looking forward to hearing back.",0
+L0167,214.0,Finance,Team Lead,0,Organic Search,4,7.3,3,high,"Hey there, ready to buy. Appreciate your time.",1
+L0168,68.0,Finance,Team Lead,0,Organic Search,1,2.5,2,high,"To whom it may concern, can you send more information. Looking forward to hearing back.",0
+L0169,182.0,SaaS,Individual Contributor,0,Referral,6,5.2,3,medium,"Hey there, checking feature compatibility. Thanks!",1
+L0170,65.0,Logistics,VP,0,Content Download,1,0.5,0,medium,"Hey there, want to understand pricing tiers. Looking forward to hearing back.",1
+L0171,4.0,Education,Team Lead,0,LinkedIn,1,0.7,3,medium,"Hey there, our budget is approved.",1
+L0172,4.0,SaaS,Director,0,Organic Search,5,1.8,2,high,"Hello, following up on a previous conversation. Let me know next steps.",0
+L0173,226.0,Finance,Other,0,Referral,1,1.2,1,medium,"To whom it may concern, checking feature compatibility.",0
+L0174,22.0,Finance,VP,0,Paid Ads,1,10.2,1,medium,"To whom it may concern, can we schedule a call this week. Appreciate your time.",1
+L0175,199.0,SaaS,Other,0,Content Download,3,2.5,1,low,"Hey there, ready to buy. Thanks!",1
+L0176,9310.0,Real Estate,Individual Contributor,2000,Organic Search,6,0.4,1,high,"Hey there, curious about your product.",1
+L0177,89.0,Education,Individual Contributor,0,LinkedIn,1,1.0,0,high,"Hey there, checking feature compatibility. Appreciate your time.",0
+L0178,2384.0,Retail,Individual Contributor,0,Cold Outreach,3,9.4,0,low,"Hey there, just browsing. Appreciate your time.",0
+L0179,2314.0,Manufacturing,Individual Contributor,0,Referral,2,3.0,1,medium,"Hey there, no budget allocated right now. Thanks!",1
+L0180,23.0,E-commerce,Director,0,Event,1,18.4,2,low,"Hey there, curious about your product. Let me know next steps.",0
+L0181,514.0,Retail,Team Lead,10000,Cold Outreach,7,2.9,0,medium,"Hello, need a demo this week. Thanks!",1
+L0182,21.0,Logistics,VP,50000,Event,2,1.1,0,medium,"Hey there, no budget allocated right now. Let me know next steps.",0
+L0183,4.0,Finance,Director,0,Paid Ads,1,4.9,3,medium,"Hello, our budget is approved. Looking forward to hearing back.",0
+L0184,79.0,Healthcare,Individual Contributor,0,LinkedIn,2,2.6,1,medium,"Hi team, our budget is approved.",0
+L0185,672.0,Healthcare,VP,2000,Cold Outreach,1,2.1,1,medium,"Hi team, our budget is approved. Let me know next steps.",1
+L0186,61.0,Retail,Individual Contributor,0,Organic Search,7,0.2,1,low,"Hello, our budget is approved. Appreciate your time.",1
+L0187,28.0,E-commerce,Individual Contributor,0,Content Download,2,7.2,2,medium,"Hey there, interested in learning more. Appreciate your time.",0
+L0188,4.0,Logistics,Other,2000,Cold Outreach,12,3.6,1,high,"Hey there, checking feature compatibility. Thanks!",1
+L0189,88.0,SaaS,Manager,0,Referral,1,1.4,1,high,"To whom it may concern, evaluating this for our team. Let me know next steps.",1
+L0190,197.0,E-commerce,Team Lead,0,LinkedIn,1,0.4,2,medium,"To whom it may concern, checking feature compatibility. Let me know next steps.",0
+L0191,28.0,Other,Manager,0,Organic Search,1,2.2,2,low,"Hello, interested in learning more. Thanks!",0
+L0192,77.0,Other,Manager,0,Event,2,3.4,2,medium,"Hi team, no budget allocated right now. Thanks!",0
+L0193,5.0,E-commerce,Director,0,Organic Search,1,4.5,1,low,"To whom it may concern, decision maker here.",0
+L0194,1618.0,Other,Individual Contributor,10000,Referral,2,1.1,0,low,"To whom it may concern, comparing vendors and want pricing. Appreciate your time.",1
+L0195,593.0,Logistics,Other,0,Content Download,6,14.2,2,low,"To whom it may concern, our budget is approved. Looking forward to hearing back.",0
+L0196,618.0,Other,Individual Contributor,0,LinkedIn,1,3.4,1,high,"Hi team, we are looking to purchase. Thanks!",1
+L0197,2166.0,Finance,VP,0,Organic Search,3,1.8,0,high,"Hi team, evaluating this for our team. Thanks!",1
+L0198,4.0,Finance,Manager,500,Referral,1,0.5,1,low,"Hi team, student working on a project. Thanks!",0
+L0199,684.0,SaaS,Other,0,Organic Search,12,15.8,3,medium,"To whom it may concern, checking feature compatibility.",0
+L0200,27.0,Logistics,Other,50000,LinkedIn,15,4.2,0,medium,"Hi team, no budget allocated right now. Thanks!",1
+L0201,213.0,Manufacturing,Team Lead,0,Cold Outreach,2,0.2,0,low,"To whom it may concern, no budget allocated right now. Let me know next steps.",0
+L0202,28.0,Finance,Manager,0,Organic Search,2,3.3,0,low,"Hello, evaluating this for our team. Appreciate your time.",0
+L0203,6543.0,E-commerce,Manager,500,Cold Outreach,10,9.0,1,high,"Hello, decision maker here. Thanks!",1
+L0204,21.0,Manufacturing,Manager,0,Paid Ads,1,0.2,0,high,"Hi team, need a demo this week. Let me know next steps.",0
+L0205,194.0,Healthcare,Individual Contributor,2000,Paid Ads,1,6.7,4,medium,"Hey there, our budget is approved. Appreciate your time.",1
+L0206,1765.0,E-commerce,VP,0,Content Download,2,1.6,3,high,"Hey there, can you send more information. Appreciate your time.",1
+L0207,2031.0,Manufacturing,Manager,0,Organic Search,1,4.4,0,medium,"To whom it may concern, following up on a previous conversation. Appreciate your time.",0
+L0208,20.0,E-commerce,Director,150000,Webinar,5,5.7,1,low,"To whom it may concern, just researching options. Looking forward to hearing back.",0
+L0209,23.0,Other,Other,10000,Cold Outreach,1,2.7,1,medium,"Hi team, no budget allocated right now. Let me know next steps.",0
+L0210,6535.0,Finance,Team Lead,0,Paid Ads,5,4.3,0,medium,"Hi team, following up on a previous conversation. Looking forward to hearing back.",0
+L0211,9048.0,Other,Manager,10000,Content Download,4,3.9,2,low,"Hello, interested in learning more. Appreciate your time.",1
+L0212,235.0,Retail,Manager,0,Organic Search,6,4.0,1,high,"Hey there, can we schedule a call this week. Thanks!",1
+L0213,7800.0,Other,Individual Contributor,0,Content Download,3,10.2,0,medium,"To whom it may concern, maybe next year. Let me know next steps.",0
+L0214,191.0,Logistics,Individual Contributor,0,Organic Search,1,1.0,3,medium,"To whom it may concern, evaluating this for our team. Looking forward to hearing back.",0
+L0215,1609.0,Education,Manager,0,Paid Ads,1,1.3,1,medium,"Hello, interested in learning more. Looking forward to hearing back.",0
+L0216,20.0,Real Estate,Student,0,LinkedIn,4,3.0,0,medium,"Hey there, can you send more information. Appreciate your time.",0
+L0217,22.0,Retail,Other,0,Organic Search,2,0.6,1,medium,"To whom it may concern, just researching options. Let me know next steps.",0
+L0218,67.0,Education,Manager,0,Paid Ads,1,3.2,2,low,"Hey there, no budget allocated right now. Let me know next steps.",0
+L0219,5.0,Real Estate,Director,2000,Organic Search,13,0.9,3,low,"Hi team, following up on a previous conversation.",1
+L0220,643.0,Logistics,C-Level,0,LinkedIn,1,1.8,3,medium,"Hi team, maybe next year. Thanks!",1
+L0221,4.0,Retail,Individual Contributor,0,Content Download,2,0.9,2,medium,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0222,4.0,SaaS,C-Level,10000,Paid Ads,1,0.9,1,medium,"Hey there, curious about your product.",1
+L0223,166.0,Healthcare,Individual Contributor,10000,Content Download,10,2.4,0,medium,"To whom it may concern, no budget allocated right now. Appreciate your time.",1
+L0224,87.0,E-commerce,Director,2000,Referral,9,3.3,3,medium,"Hello, interested in learning more. Thanks!",1
+L0225,234.0,Manufacturing,Individual Contributor,0,Paid Ads,2,0.2,1,low,"Hi team, following up on a previous conversation.",0
+L0226,21.0,Real Estate,VP,0,Organic Search,4,6.4,2,low,"Hello, interested in learning more. Let me know next steps.",1
+L0227,76.0,Logistics,Manager,0,Content Download,6,1.1,3,medium,"Hello, not sure if we need this yet. Appreciate your time.",0
+L0228,28.0,Manufacturing,Individual Contributor,10000,Webinar,2,2.8,0,medium,"Hey there, decision maker here. Appreciate your time.",0
+L0229,21.0,Logistics,C-Level,0,Webinar,5,2.2,0,low,"Hello, can we schedule a call this week. Appreciate your time.",1
+L0230,25.0,Retail,VP,0,Referral,1,0.7,3,medium,"To whom it may concern, want to understand pricing tiers. Thanks!",0
+L0231,521.0,Other,Manager,0,Content Download,3,2.3,0,medium,"Hello, decision maker here. Let me know next steps.",0
+L0232,23.0,Manufacturing,Manager,0,Referral,1,4.7,0,medium,"Hey there, checking feature compatibility.",0
+L0233,180.0,Manufacturing,Individual Contributor,0,LinkedIn,7,5.2,2,high,"Hey there, interested in learning more. Looking forward to hearing back.",0
+L0234,62.0,Other,Individual Contributor,0,Content Download,1,0.2,2,high,"Hello, can we schedule a call this week. Appreciate your time.",0
+L0235,4.0,Retail,Other,500,LinkedIn,1,0.7,1,low,"Hey there, checking feature compatibility. Looking forward to hearing back.",0
+L0236,482.0,Retail,Team Lead,0,Referral,1,4.9,2,high,"To whom it may concern, following up on a previous conversation. Appreciate your time.",0
+L0237,672.0,Education,VP,0,Webinar,3,4.1,0,low,"Hello, curious about your product.",0
+L0238,212.0,Real Estate,Team Lead,2000,Organic Search,2,3.8,1,low,"To whom it may concern, comparing vendors and want pricing. Let me know next steps.",1
+L0239,87.0,Education,Director,0,Organic Search,4,1.4,3,medium,"To whom it may concern, can we schedule a call this week. Appreciate your time.",1
+L0240,21.0,Healthcare,Team Lead,0,Paid Ads,4,5.1,2,low,"Hi team, can you send more information. Thanks!",0
+L0241,60.0,Retail,C-Level,0,Content Download,1,2.4,0,medium,"Hey there, following up on a previous conversation. Let me know next steps.",0
+L0242,682.0,Logistics,Team Lead,0,Organic Search,1,20.4,2,high,"To whom it may concern, not sure if we need this yet. Let me know next steps.",0
+L0243,4.0,Healthcare,C-Level,0,Referral,6,2.5,1,low,"Hello, looking to switch from our current provider. Let me know next steps.",1
+L0244,5.0,Logistics,Team Lead,2000,Content Download,3,2.6,4,low,"Hey there, evaluating this for our team.",0
+L0245,1873.0,Real Estate,Director,0,Event,15,3.1,3,medium,"Hey there, not sure if we need this yet.",0
+L0246,25.0,Real Estate,Team Lead,2000,Paid Ads,1,3.0,1,medium,"To whom it may concern, evaluating this for our team.",1
+L0247,1735.0,SaaS,Individual Contributor,0,LinkedIn,4,5.5,3,medium,"Hello, ready to buy. Looking forward to hearing back.",0
+L0248,207.0,Finance,VP,0,Organic Search,2,0.3,4,high,"To whom it may concern, not sure if we need this yet. Let me know next steps.",1
+L0249,548.0,E-commerce,C-Level,150000,Content Download,3,10.9,2,low,"Hello, can we schedule a call this week. Looking forward to hearing back.",1
+L0250,22.0,SaaS,Director,0,Organic Search,1,0.5,4,high,"Hey there, interested in learning more. Let me know next steps.",1
+L0251,21.0,Manufacturing,Manager,0,Webinar,1,0.7,1,low,"Hey there, just browsing. Appreciate your time.",0
+L0252,512.0,Healthcare,VP,2000,LinkedIn,1,2.0,0,medium,"To whom it may concern, want to understand pricing tiers.",1
+L0253,4.0,Healthcare,Individual Contributor,0,LinkedIn,4,4.5,2,high,"Hello, student working on a project. Let me know next steps.",0
+L0254,82.0,Other,Manager,0,Content Download,1,5.9,1,medium,"Hello, maybe next year. Appreciate your time.",1
+L0255,29.0,Other,Team Lead,0,LinkedIn,2,3.1,1,low,"Hello, student working on a project. Appreciate your time.",0
+L0256,22.0,Manufacturing,Individual Contributor,0,Paid Ads,10,10.5,1,low,"Hey there, can you send more information. Let me know next steps.",0
+L0257,5.0,Logistics,Director,10000,Webinar,1,0.7,1,low,"Hello, our budget is approved. Let me know next steps.",1
+L0258,516.0,Logistics,Manager,0,Organic Search,2,7.6,0,low,"Hey there, urgent requirement. Appreciate your time.",1
+L0259,1974.0,Manufacturing,Individual Contributor,0,Organic Search,2,1.7,3,high,"Hey there, can we schedule a call this week. Thanks!",1
+L0260,2007.0,Real Estate,VP,0,Organic Search,3,1.7,1,low,"Hi team, checking feature compatibility. Thanks!",0
+L0261,5.0,Real Estate,Team Lead,0,Paid Ads,1,1.4,3,high,"Hey there, urgent requirement. Looking forward to hearing back.",0
+L0262,61.0,SaaS,Individual Contributor,0,LinkedIn,5,0.8,1,high,"Hey there, maybe next year. Let me know next steps.",0
+L0263,26.0,Other,Individual Contributor,500,Content Download,8,4.0,1,high,"To whom it may concern, we are looking to purchase. Looking forward to hearing back.",1
+L0264,7398.0,Finance,VP,0,Referral,1,1.3,2,low,"Hello, just browsing. Thanks!",1
+L0265,4.0,Other,Other,0,Referral,2,0.8,3,medium,"Hello, no budget allocated right now. Let me know next steps.",1
+L0266,4.0,SaaS,Manager,500,Content Download,9,7.2,1,low,"To whom it may concern, our budget is approved. Let me know next steps.",1
+L0267,24.0,Other,Individual Contributor,0,LinkedIn,1,2.0,1,medium,"Hello, urgent requirement. Let me know next steps.",0
+L0268,27.0,Manufacturing,Individual Contributor,50000,LinkedIn,4,6.9,1,low,"To whom it may concern, just browsing. Thanks!",0
+L0269,5.0,Finance,VP,0,Event,1,0.2,2,medium,"Hey there, want to understand pricing tiers.",0
+L0270,716.0,Retail,Other,0,Referral,1,0.2,0,medium,"Hello, evaluating this for our team. Looking forward to hearing back.",1
+L0271,180.0,Logistics,Individual Contributor,500,Content Download,2,1.3,2,low,"Hey there, our budget is approved. Let me know next steps.",0
+L0272,23.0,Logistics,Manager,10000,Referral,1,8.1,0,high,"Hello, not sure if we need this yet. Thanks!",0
+L0273,4.0,Real Estate,Director,0,Webinar,14,2.5,1,medium,"Hey there, decision maker here. Let me know next steps.",1
+L0274,4.0,Real Estate,Individual Contributor,500,Content Download,3,1.4,1,low,"Hey there, interested in learning more.",0
+L0275,165.0,E-commerce,Director,0,Organic Search,7,0.2,1,high,"Hey there, checking feature compatibility. Looking forward to hearing back.",0
+L0276,7105.0,Other,Student,50000,LinkedIn,3,1.5,3,medium,"Hey there, maybe next year. Let me know next steps.",1
+L0277,2032.0,Finance,Manager,500,Content Download,1,5.6,2,medium,"Hi team, checking feature compatibility.",1
+L0278,26.0,Retail,Manager,50000,Cold Outreach,1,13.9,0,medium,"Hello, just browsing. Let me know next steps.",0
+L0279,5.0,Logistics,Team Lead,0,Paid Ads,1,2.4,1,low,"To whom it may concern, evaluating this for our team. Let me know next steps.",1
+L0280,63.0,Healthcare,Team Lead,0,LinkedIn,1,0.8,0,high,"Hi team, just researching options. Looking forward to hearing back.",1
+L0281,28.0,Logistics,VP,500,Organic Search,3,1.5,0,medium,"Hi team, ready to buy. Thanks!",1
+L0282,191.0,Retail,Director,2000,Webinar,1,7.0,1,low,"To whom it may concern, want to understand pricing tiers. Appreciate your time.",1
+L0283,533.0,Education,Individual Contributor,0,Content Download,1,1.8,2,low,"To whom it may concern, not the right time for us.",0
+L0284,23.0,Healthcare,Director,0,LinkedIn,6,4.3,0,low,"Hi team, looking to switch from our current provider. Appreciate your time.",1
+L0285,80.0,Other,C-Level,0,Referral,4,0.6,1,high,"Hey there, maybe next year. Let me know next steps.",0
+L0286,26.0,Education,Individual Contributor,2000,Referral,1,4.0,2,low,"To whom it may concern, curious about your product. Appreciate your time.",1
+L0287,9527.0,Finance,Team Lead,2000,Content Download,1,1.9,2,low,"Hi team, evaluating this for our team. Looking forward to hearing back.",0
+L0288,225.0,Retail,C-Level,10000,Content Download,1,6.6,2,high,"Hi team, urgent requirement. Appreciate your time.",1
+L0289,4.0,Manufacturing,Individual Contributor,2000,Paid Ads,4,2.7,3,low,"Hi team, curious about your product. Appreciate your time.",1
+L0290,219.0,E-commerce,VP,0,Organic Search,3,5.7,0,medium,"Hi team, want to understand pricing tiers. Let me know next steps.",0
+L0291,1865.0,Education,C-Level,0,Organic Search,1,0.2,2,low,"Hello, comparing vendors and want pricing.",1
+L0292,2061.0,Finance,VP,2000,Organic Search,3,1.3,2,medium,"Hello, ready to buy.",1
+L0293,232.0,Finance,Team Lead,2000,Content Download,1,0.2,1,medium,"Hey there, want to understand pricing tiers. Thanks!",0
+L0294,26.0,Other,VP,500,Organic Search,7,7.5,1,medium,"Hey there, just researching options. Thanks!",0
+L0295,4.0,Healthcare,Director,500,Organic Search,3,5.7,3,medium,"Hey there, following up on a previous conversation. Thanks!",1
+L0296,4.0,E-commerce,Director,0,Event,2,2.3,4,low,"Hello, interested in learning more. Let me know next steps.",0
+L0297,185.0,Education,Team Lead,0,Organic Search,3,3.5,4,medium,"Hey there, comparing vendors and want pricing. Let me know next steps.",1
+L0298,21.0,Healthcare,Manager,0,LinkedIn,3,0.3,0,low,"Hi team, evaluating this for our team. Thanks!",0
+L0299,26.0,Real Estate,Manager,0,Webinar,1,1.1,4,low,"Hi team, following up on a previous conversation. Let me know next steps.",0
+L0300,188.0,Logistics,Manager,0,Organic Search,5,3.6,2,high,"Hey there, checking feature compatibility.",1
+L0301,7202.0,Other,Team Lead,0,Event,1,0.2,1,low,"To whom it may concern, not sure if we need this yet.",0
+L0302,1931.0,Finance,Team Lead,0,Referral,4,0.2,4,medium,"Hi team, following up on a previous conversation.",0
+L0303,70.0,Manufacturing,Manager,0,Organic Search,5,0.7,0,medium,"Hi team, checking feature compatibility. Let me know next steps.",1
+L0304,609.0,Logistics,Team Lead,0,Content Download,2,1.1,0,low,"To whom it may concern, checking feature compatibility. Let me know next steps.",0
+L0305,5.0,Logistics,Individual Contributor,2000,Organic Search,2,3.0,2,high,"Hi team, can we schedule a call this week. Let me know next steps.",1
+L0306,75.0,Education,Team Lead,50000,Referral,6,9.0,0,high,"Hi team, need a demo this week. Thanks!",1
+L0307,21.0,Manufacturing,Team Lead,0,Referral,1,2.7,2,medium,"Hey there, decision maker here. Appreciate your time.",1
+L0308,83.0,Other,Team Lead,10000,Cold Outreach,3,1.6,3,medium,"Hey there, following up on a previous conversation. Appreciate your time.",1
+L0309,5.0,Retail,Director,2000,Webinar,1,1.7,0,low,"Hi team, looking to switch from our current provider. Let me know next steps.",1
+L0310,74.0,Retail,Individual Contributor,0,Organic Search,2,0.2,0,medium,"To whom it may concern, want to understand pricing tiers. Appreciate your time.",0
+L0311,236.0,Finance,VP,0,Organic Search,1,2.3,1,high,"Hey there, maybe next year. Appreciate your time.",1
+L0312,4.0,Real Estate,Director,0,Referral,18,3.5,1,low,"Hi team, checking feature compatibility. Looking forward to hearing back.",1
+L0313,5.0,Real Estate,Manager,500,Referral,1,1.2,0,low,"Hey there, just browsing. Looking forward to hearing back.",1
+L0314,67.0,Healthcare,Director,0,Cold Outreach,4,2.4,2,low,"Hi team, checking feature compatibility. Let me know next steps.",0
+L0315,7170.0,E-commerce,Director,10000,Referral,2,11.5,0,high,"To whom it may concern, interested in learning more. Let me know next steps.",1
+L0316,2243.0,Education,Team Lead,0,Organic Search,2,2.4,1,high,"Hi team, need a demo this week.",1
+L0317,63.0,Retail,Student,0,Content Download,9,14.3,0,low,"Hey there, not the right time for us. Let me know next steps.",0
+L0318,206.0,Real Estate,Manager,0,LinkedIn,3,0.7,1,low,"To whom it may concern, just browsing. Let me know next steps.",0
+L0319,26.0,Manufacturing,Individual Contributor,10000,LinkedIn,2,0.4,1,medium,"Hey there, following up on a previous conversation. Looking forward to hearing back.",0
+L0320,5.0,E-commerce,Manager,0,Organic Search,3,2.4,1,high,"Hello, decision maker here. Thanks!",1
+L0321,2061.0,Logistics,Individual Contributor,2000,Referral,5,7.3,1,low,"Hi team, comparing vendors and want pricing. Looking forward to hearing back.",1
+L0322,194.0,Retail,VP,0,Organic Search,2,0.7,1,high,"Hi team, urgent requirement. Looking forward to hearing back.",0
+L0323,223.0,Other,Director,0,Content Download,2,2.5,5,high,"To whom it may concern, comparing vendors and want pricing.",1
+L0324,21.0,Other,Team Lead,2000,Paid Ads,5,4.3,1,low,"Hi team, not the right time for us.",0
+L0325,7370.0,Manufacturing,Team Lead,10000,Event,2,0.4,3,medium,"Hello, interested in learning more. Looking forward to hearing back.",1
+L0326,24.0,Manufacturing,Director,0,Cold Outreach,9,1.4,3,high,"Hey there, evaluating this for our team. Let me know next steps.",1
+L0327,4.0,Healthcare,Director,0,Paid Ads,6,6.3,2,high,"To whom it may concern, need a demo this week. Let me know next steps.",1
+L0328,25.0,Healthcare,VP,2000,Paid Ads,6,5.9,0,high,"Hi team, interested in learning more.",1
+L0329,674.0,Finance,Individual Contributor,500,Organic Search,4,4.1,1,high,"To whom it may concern, looking to switch from our current provider. Appreciate your time.",1
+L0330,1906.0,Education,Individual Contributor,0,LinkedIn,1,3.8,2,high,"Hey there, student working on a project. Looking forward to hearing back.",0
+L0331,5.0,Education,Manager,2000,Content Download,5,0.4,2,high,"Hi team, not sure if we need this yet. Thanks!",1
+L0332,7354.0,Healthcare,VP,500,Organic Search,3,11.2,1,low,"Hi team, following up on a previous conversation. Let me know next steps.",1
+L0333,2004.0,Manufacturing,VP,0,Event,1,0.2,2,medium,"To whom it may concern, can you send more information. Appreciate your time.",0
+L0334,73.0,Other,Individual Contributor,0,LinkedIn,1,2.7,3,low,"To whom it may concern, can we schedule a call this week. Looking forward to hearing back.",0
+L0335,20.0,Finance,Individual Contributor,10000,Organic Search,1,0.2,3,medium,"Hi team, following up on a previous conversation. Looking forward to hearing back.",1
+L0336,4.0,Real Estate,VP,0,Organic Search,1,1.5,2,medium,"Hey there, interested in learning more.",0
+L0337,1607.0,Logistics,Other,500,Referral,17,4.2,1,high,"Hey there, not the right time for us. Let me know next steps.",1
+L0338,4.0,Finance,Individual Contributor,0,Paid Ads,7,0.2,1,low,"Hi team, looking to switch from our current provider. Let me know next steps.",0
+L0339,183.0,Finance,Manager,0,Content Download,9,2.0,1,high,"Hello, our budget is approved. Thanks!",1
+L0340,27.0,Manufacturing,Team Lead,0,Organic Search,1,7.2,0,high,"Hey there, evaluating this for our team. Let me know next steps.",1
+L0341,7190.0,SaaS,Individual Contributor,0,Organic Search,2,4.4,4,low,"To whom it may concern, can we schedule a call this week. Thanks!",0
+L0342,26.0,Healthcare,Manager,0,LinkedIn,6,4.0,1,medium,"Hello, looking to switch from our current provider.",0
+L0343,61.0,Retail,Other,0,Event,1,0.2,0,low,"Hi team, just browsing. Appreciate your time.",0
+L0344,7621.0,SaaS,Team Lead,500,Organic Search,1,8.3,4,low,"Hi team, checking feature compatibility. Appreciate your time.",1
+L0345,64.0,E-commerce,Manager,10000,Organic Search,1,0.8,1,medium,"To whom it may concern, just browsing.",1
+L0346,84.0,Real Estate,VP,0,Content Download,1,3.5,0,medium,"Hey there, checking feature compatibility. Let me know next steps.",1
+L0347,179.0,Real Estate,VP,0,Organic Search,1,0.3,1,medium,"Hey there, we are looking to purchase. Thanks!",1
+L0348,7058.0,Other,Individual Contributor,2000,LinkedIn,3,0.7,0,high,"Hey there, checking feature compatibility. Let me know next steps.",1
+L0349,561.0,Real Estate,Team Lead,10000,Content Download,1,0.9,1,medium,"Hello, not sure if we need this yet. Appreciate your time.",0
+L0350,74.0,Other,Student,0,LinkedIn,5,5.0,1,high,"Hi team, checking feature compatibility. Appreciate your time.",0
+L0351,8394.0,Manufacturing,Individual Contributor,10000,Referral,1,1.5,3,medium,"Hello, urgent requirement. Looking forward to hearing back.",1
+L0352,27.0,Healthcare,Director,0,Event,5,9.4,1,high,"Hi team, interested in learning more.",1
+L0353,24.0,Retail,Director,0,Organic Search,1,11.4,1,high,"Hey there, want to understand pricing tiers. Looking forward to hearing back.",0
+L0354,664.0,Healthcare,Manager,2000,LinkedIn,1,6.8,0,low,"Hi team, curious about your product. Thanks!",0
+L0355,74.0,Manufacturing,Individual Contributor,500,Organic Search,5,5.6,0,medium,"Hello, comparing vendors and want pricing.",1
+L0356,22.0,Healthcare,Manager,0,LinkedIn,7,3.3,4,low,"Hello, ready to buy. Appreciate your time.",1
+L0357,4.0,Logistics,Team Lead,0,LinkedIn,1,1.4,5,low,"Hey there, can you send more information. Looking forward to hearing back.",0
+L0358,70.0,Healthcare,Director,0,Content Download,1,0.3,2,low,"Hi team, checking feature compatibility. Appreciate your time.",1
+L0359,9352.0,Logistics,Manager,0,Webinar,1,1.9,2,medium,"Hey there, no budget allocated right now.",0
+L0360,78.0,SaaS,Manager,0,Referral,1,0.3,1,low,"Hi team, evaluating this for our team. Looking forward to hearing back.",0
+L0361,5.0,Logistics,C-Level,0,Organic Search,7,0.4,0,medium,"Hi team, can you send more information. Let me know next steps.",1
+L0362,77.0,Education,Manager,500,Organic Search,1,0.3,6,medium,"Hi team, evaluating this for our team. Let me know next steps.",1
+L0363,547.0,Other,Student,0,Organic Search,2,7.3,2,low,"To whom it may concern, not the right time for us. Appreciate your time.",0
+L0364,5.0,Other,Team Lead,0,Organic Search,4,8.1,1,medium,"Hi team, not the right time for us. Appreciate your time.",0
+L0365,2118.0,Other,VP,2000,Paid Ads,1,7.2,2,low,"Hey there, curious about your product.",0
+L0366,4.0,Logistics,VP,0,Event,1,0.4,0,high,"Hello, following up on a previous conversation. Let me know next steps.",0
+L0367,4.0,Logistics,Individual Contributor,0,Content Download,1,2.3,3,high,"Hey there, not sure if we need this yet. Let me know next steps.",0
+L0368,7281.0,Retail,Individual Contributor,0,Cold Outreach,10,0.7,2,low,"Hi team, need a demo this week. Thanks!",1
+L0369,8456.0,Logistics,Manager,150000,Content Download,2,6.1,0,high,"Hello, can we schedule a call this week. Looking forward to hearing back.",1
+L0370,195.0,Education,VP,0,Paid Ads,2,0.6,1,low,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0371,25.0,Education,Individual Contributor,500,Referral,2,0.2,2,low,"Hey there, just researching options. Let me know next steps.",0
+L0372,619.0,Education,Manager,50000,Referral,1,10.2,1,high,"To whom it may concern, interested in learning more. Looking forward to hearing back.",1
+L0373,72.0,Manufacturing,Individual Contributor,0,LinkedIn,1,10.7,1,medium,"Hey there, student working on a project. Let me know next steps.",0
+L0374,27.0,Other,Director,0,Organic Search,1,8.4,2,low,"Hey there, student working on a project. Looking forward to hearing back.",0
+L0375,716.0,Real Estate,VP,0,Webinar,1,0.6,0,low,"Hi team, student working on a project. Looking forward to hearing back.",0
+L0376,60.0,Retail,Individual Contributor,0,Content Download,2,2.3,1,high,"Hey there, maybe next year. Thanks!",0
+L0377,234.0,Retail,Manager,2000,Paid Ads,12,0.5,1,low,"To whom it may concern, interested in learning more.",1
+L0378,75.0,Education,Manager,0,Organic Search,1,10.2,2,high,"Hey there, we are looking to purchase. Looking forward to hearing back.",0
+L0379,6692.0,Healthcare,Other,0,LinkedIn,1,0.9,4,medium,"Hey there, want to understand pricing tiers. Appreciate your time.",0
+L0380,1998.0,Finance,Manager,0,Webinar,2,13.9,2,low,"Hello, want to understand pricing tiers. Thanks!",1
+L0381,83.0,E-commerce,Individual Contributor,0,LinkedIn,1,5.0,1,medium,"Hi team, our budget is approved.",0
+L0382,229.0,Retail,Team Lead,0,Content Download,3,3.8,1,medium,"Hi team, following up on a previous conversation. Looking forward to hearing back.",0
+L0383,29.0,Other,Manager,0,Content Download,13,1.8,1,medium,"To whom it may concern, need a demo this week. Thanks!",1
+L0384,24.0,Healthcare,Director,0,Paid Ads,14,1.6,3,medium,"Hello, student working on a project. Appreciate your time.",0
+L0385,5.0,SaaS,Team Lead,0,Webinar,1,5.5,0,high,"Hey there, checking feature compatibility. Thanks!",0
+L0386,4.0,Logistics,Team Lead,0,LinkedIn,1,1.0,1,medium,"To whom it may concern, no budget allocated right now. Thanks!",0
+L0387,71.0,Retail,Individual Contributor,150000,Paid Ads,1,1.1,1,high,"Hey there, curious about your product. Appreciate your time.",0
+L0388,20.0,Finance,Manager,0,Paid Ads,4,4.4,2,medium,"To whom it may concern, just browsing. Appreciate your time.",0
+L0389,7120.0,Manufacturing,Student,2000,Organic Search,5,2.5,1,low,"To whom it may concern, checking feature compatibility. Thanks!",1
+L0390,61.0,Finance,Manager,0,Paid Ads,1,2.1,1,medium,"Hey there, need a demo this week. Let me know next steps.",0
+L0391,2166.0,Logistics,Individual Contributor,0,Content Download,5,0.4,3,medium,"Hi team, evaluating this for our team.",1
+L0392,68.0,E-commerce,VP,0,Webinar,6,0.5,0,low,"Hi team, no budget allocated right now. Thanks!",0
+L0393,63.0,Manufacturing,Individual Contributor,50000,LinkedIn,1,0.4,0,low,"Hello, can we schedule a call this week. Appreciate your time.",0
+L0394,226.0,E-commerce,Individual Contributor,0,Paid Ads,4,1.3,2,high,"To whom it may concern, comparing vendors and want pricing. Looking forward to hearing back.",0
+L0395,680.0,SaaS,VP,150000,Content Download,4,3.1,0,medium,"Hi team, maybe next year. Appreciate your time.",1
+L0396,84.0,Retail,VP,500,Referral,2,7.9,1,medium,"Hello, urgent requirement. Appreciate your time.",0
+L0397,74.0,E-commerce,Team Lead,0,Webinar,5,0.9,1,medium,"Hello, urgent requirement. Let me know next steps.",0
+L0398,73.0,Education,Team Lead,0,Content Download,1,1.6,2,medium,"Hey there, ready to buy. Thanks!",1
+L0399,2256.0,Healthcare,Individual Contributor,0,Referral,1,2.4,0,high,"Hey there, interested in learning more. Appreciate your time.",1
+L0400,5.0,Healthcare,C-Level,0,LinkedIn,6,1.2,1,low,"To whom it may concern, can we schedule a call this week.",0
+L0401,206.0,SaaS,Director,2000,Referral,1,0.4,4,low,"Hi team, not sure if we need this yet. Looking forward to hearing back.",1
+L0402,680.0,Finance,Individual Contributor,0,Content Download,1,3.1,2,medium,"To whom it may concern, need a demo this week. Let me know next steps.",1
+L0403,22.0,Manufacturing,Student,0,Paid Ads,1,4.3,2,medium,"Hey there, comparing vendors and want pricing. Let me know next steps.",0
+L0404,554.0,SaaS,Manager,0,Event,1,1.0,1,low,"To whom it may concern, curious about your product.",0
+L0405,1682.0,Logistics,Director,50000,Event,2,8.7,1,low,"Hi team, interested in learning more. Appreciate your time.",1
+L0406,4.0,Other,VP,0,Organic Search,10,5.2,2,medium,"Hi team, not the right time for us.",0
+L0407,20.0,Other,Individual Contributor,0,LinkedIn,7,14.3,0,medium,"Hello, curious about your product. Looking forward to hearing back.",0
+L0408,5.0,Real Estate,Team Lead,500,Referral,2,1.1,3,high,"Hey there, just researching options. Thanks!",1
+L0409,4.0,Other,Individual Contributor,2000,Paid Ads,5,0.2,2,high,"Hello, looking to switch from our current provider. Let me know next steps.",1
+L0410,4.0,Retail,Individual Contributor,0,Event,1,0.9,5,high,"Hi team, just browsing.",1
+L0411,21.0,Retail,Individual Contributor,0,Referral,1,1.3,3,high,"Hi team, not the right time for us. Appreciate your time.",1
+L0412,5.0,Logistics,Individual Contributor,500,Referral,4,3.9,0,low,"To whom it may concern, interested in learning more. Looking forward to hearing back.",1
+L0413,76.0,Manufacturing,Individual Contributor,500,Referral,6,2.7,2,medium,"Hey there, interested in learning more. Let me know next steps.",0
+L0414,25.0,Education,Other,0,Content Download,7,1.6,1,low,"Hi team, comparing vendors and want pricing.",0
+L0415,75.0,Education,Manager,0,Webinar,2,4.0,1,medium,"Hi team, need a demo this week. Looking forward to hearing back.",0
+L0416,67.0,Retail,Manager,2000,Referral,1,3.0,2,medium,"Hello, evaluating this for our team. Appreciate your time.",0
+L0417,588.0,Logistics,Manager,2000,Organic Search,2,0.8,3,medium,"Hello, want to understand pricing tiers. Let me know next steps.",1
+L0418,195.0,Logistics,Director,0,Referral,10,3.7,1,low,"Hey there, just researching options. Thanks!",0
+L0419,25.0,SaaS,Other,0,Organic Search,4,0.8,4,low,"Hi team, want to understand pricing tiers. Looking forward to hearing back.",0
+L0420,22.0,Manufacturing,Manager,0,Paid Ads,1,6.3,2,low,"To whom it may concern, not the right time for us.",0
+L0421,4.0,Logistics,C-Level,2000,LinkedIn,1,1.4,4,high,"Hi team, evaluating this for our team. Thanks!",1
+L0422,684.0,Manufacturing,Other,0,Organic Search,1,2.3,2,high,"Hi team, urgent requirement. Looking forward to hearing back.",1
+L0423,5.0,Manufacturing,Individual Contributor,2000,Organic Search,3,1.8,1,medium,"Hey there, interested in learning more. Appreciate your time.",1
+L0424,173.0,Real Estate,Director,2000,Event,2,0.2,1,high,"To whom it may concern, can you send more information. Looking forward to hearing back.",0
+L0425,73.0,Healthcare,Manager,0,LinkedIn,1,1.6,2,low,"To whom it may concern, can we schedule a call this week. Looking forward to hearing back.",0
+L0426,83.0,Retail,Team Lead,0,Paid Ads,5,6.2,0,high,"Hi team, evaluating this for our team. Appreciate your time.",1
+L0427,64.0,E-commerce,VP,10000,LinkedIn,6,8.3,3,high,"Hello, checking feature compatibility.",1
+L0428,1922.0,Manufacturing,Manager,0,LinkedIn,1,4.7,1,low,"Hi team, urgent requirement. Let me know next steps.",0
+L0429,21.0,Education,Manager,0,Organic Search,1,2.4,1,medium,"Hey there, no budget allocated right now. Appreciate your time.",0
+L0430,82.0,Other,Individual Contributor,0,Organic Search,2,4.5,1,low,"Hello, maybe next year. Appreciate your time.",0
+L0431,1758.0,Education,Individual Contributor,500,Paid Ads,9,0.4,0,medium,"Hi team, can we schedule a call this week. Looking forward to hearing back.",0
+L0432,68.0,Other,Other,2000,Paid Ads,4,0.2,0,low,"Hey there, maybe next year. Let me know next steps.",0
+L0433,602.0,E-commerce,Director,0,Paid Ads,1,4.2,1,low,"Hey there, looking to switch from our current provider.",1
+L0434,591.0,Healthcare,VP,0,Content Download,6,0.6,2,high,"Hello, interested in learning more.",1
+L0435,4.0,Logistics,C-Level,0,Webinar,5,0.4,1,low,"Hello, we are looking to purchase. Let me know next steps.",0
+L0436,89.0,Finance,VP,0,Organic Search,3,0.2,3,low,"Hey there, urgent requirement. Appreciate your time.",1
+L0437,176.0,Other,Other,0,Organic Search,6,4.7,1,low,"Hello, just researching options. Appreciate your time.",0
+L0438,172.0,Education,Individual Contributor,0,Paid Ads,1,3.6,3,high,"To whom it may concern, urgent requirement. Let me know next steps.",1
+L0439,61.0,Other,VP,0,Referral,1,4.4,1,low,"Hey there, want to understand pricing tiers. Appreciate your time.",0
+L0440,23.0,Education,Team Lead,0,Organic Search,17,4.6,2,medium,"Hello, our budget is approved. Let me know next steps.",1
+L0441,2115.0,SaaS,Individual Contributor,50000,Content Download,1,2.4,3,high,"To whom it may concern, student working on a project.",1
+L0442,20.0,Real Estate,Manager,0,LinkedIn,4,5.4,0,low,"Hi team, not the right time for us. Looking forward to hearing back.",0
+L0443,9096.0,Manufacturing,Other,0,Organic Search,1,3.1,2,medium,"Hello, checking feature compatibility.",0
+L0444,1755.0,Manufacturing,Individual Contributor,2000,Webinar,1,2.5,3,low,"Hello, checking feature compatibility. Let me know next steps.",0
+L0445,28.0,Healthcare,VP,500,Webinar,1,4.6,1,high,"To whom it may concern, interested in learning more. Thanks!",1
+L0446,84.0,Logistics,Manager,0,Webinar,1,1.0,4,medium,"Hey there, interested in learning more. Looking forward to hearing back.",0
+L0447,62.0,E-commerce,Other,0,Referral,2,0.2,0,medium,"Hey there, following up on a previous conversation. Looking forward to hearing back.",0
+L0448,21.0,Healthcare,Director,0,Paid Ads,4,3.2,2,low,"Hey there, student working on a project.",0
+L0449,481.0,Finance,C-Level,0,LinkedIn,10,10.4,3,low,"Hello, interested in learning more. Thanks!",1
+L0450,188.0,Finance,Manager,0,Content Download,4,1.2,2,low,"Hi team, can you send more information. Looking forward to hearing back.",0
+L0451,9247.0,Retail,C-Level,2000,Paid Ads,2,3.0,2,medium,"To whom it may concern, urgent requirement.",1
+L0452,7289.0,Healthcare,Manager,0,Referral,7,3.5,1,high,"Hi team, ready to buy. Looking forward to hearing back.",0
+L0453,23.0,Real Estate,Student,0,Organic Search,1,5.8,1,medium,"To whom it may concern, checking feature compatibility. Appreciate your time.",0
+L0454,7888.0,Other,Director,0,Referral,1,8.8,1,medium,"Hello, not sure if we need this yet. Looking forward to hearing back.",0
+L0455,2012.0,E-commerce,Team Lead,2000,Organic Search,1,2.3,1,medium,"To whom it may concern, can we schedule a call this week.",0
+L0456,61.0,Education,Other,10000,Referral,1,7.1,0,medium,"Hello, want to understand pricing tiers. Thanks!",1
+L0457,22.0,Real Estate,Director,50000,Content Download,1,2.3,0,high,"Hi team, not the right time for us. Let me know next steps.",1
+L0458,8684.0,Retail,VP,2000,LinkedIn,1,2.7,2,low,"Hey there, want to understand pricing tiers. Thanks!",0
+L0459,72.0,Healthcare,Director,2000,Referral,1,10.1,0,low,"Hello, urgent requirement. Looking forward to hearing back.",1
+L0460,4.0,Retail,VP,0,Content Download,5,7.4,2,high,"Hi team, no budget allocated right now. Looking forward to hearing back.",0
+L0461,66.0,Finance,Other,10000,Organic Search,1,0.7,1,low,"Hey there, not the right time for us. Thanks!",0
+L0462,2340.0,Manufacturing,VP,0,Paid Ads,4,6.6,2,high,"Hi team, not the right time for us.",1
+L0463,62.0,Healthcare,VP,2000,Referral,1,2.2,1,high,"Hello, student working on a project.",0
+L0464,7168.0,Other,Director,0,LinkedIn,1,1.3,2,medium,"Hi team, evaluating this for our team. Let me know next steps.",1
+L0465,5.0,E-commerce,Individual Contributor,0,Content Download,1,1.4,4,medium,"Hey there, interested in learning more. Thanks!",0
+L0466,588.0,Other,Manager,0,Content Download,5,1.0,0,low,"Hi team, maybe next year. Appreciate your time.",0
+L0467,77.0,Retail,Individual Contributor,0,LinkedIn,1,0.4,2,high,"Hey there, no budget allocated right now. Appreciate your time.",0
+L0468,75.0,Finance,Manager,0,Referral,3,5.1,0,high,"Hey there, maybe next year. Appreciate your time.",0
+L0469,192.0,E-commerce,Team Lead,0,LinkedIn,4,1.2,2,medium,"Hello, just researching options. Appreciate your time.",0
+L0470,24.0,Real Estate,Team Lead,50000,Content Download,1,6.0,1,low,"To whom it may concern, checking feature compatibility. Thanks!",1
+L0471,21.0,Education,Team Lead,0,Referral,1,4.1,3,low,"Hey there, need a demo this week. Looking forward to hearing back.",1
+L0472,4.0,Education,Director,2000,LinkedIn,2,3.2,1,low,"Hello, maybe next year. Looking forward to hearing back.",1
+L0473,70.0,Retail,VP,0,Cold Outreach,1,3.4,3,low,"Hi team, not the right time for us. Looking forward to hearing back.",0
+L0474,69.0,Finance,Individual Contributor,0,Content Download,3,3.2,1,low,"Hi team, can you send more information. Looking forward to hearing back.",0
+L0475,1932.0,Logistics,Manager,0,Paid Ads,1,4.4,0,high,"Hello, want to understand pricing tiers. Let me know next steps.",0
+L0476,5.0,SaaS,Director,500,Content Download,1,0.5,2,low,"To whom it may concern, no budget allocated right now.",1
+L0477,5.0,Real Estate,Other,500,Webinar,1,14.8,1,medium,"Hello, want to understand pricing tiers. Looking forward to hearing back.",1
+L0478,7317.0,Other,Director,0,Organic Search,1,4.7,2,high,"Hello, evaluating this for our team. Thanks!",1
+L0479,2108.0,Logistics,Manager,0,Paid Ads,5,1.8,1,low,"To whom it may concern, following up on a previous conversation. Appreciate your time.",0
+L0480,2350.0,Manufacturing,Team Lead,50000,Content Download,1,1.5,1,low,"Hi team, can you send more information. Let me know next steps.",1
+L0481,5.0,Real Estate,VP,0,Paid Ads,2,1.7,3,low,"To whom it may concern, not the right time for us. Thanks!",0
+L0482,29.0,Finance,Manager,10000,LinkedIn,14,10.1,0,high,"Hi team, urgent requirement. Let me know next steps.",1
+L0483,192.0,Manufacturing,Manager,0,Content Download,9,0.5,2,high,"To whom it may concern, can you send more information. Looking forward to hearing back.",0
+L0484,165.0,Retail,Student,0,Content Download,6,0.2,1,low,"Hi team, just researching options. Appreciate your time.",0
+L0485,5.0,Healthcare,Manager,0,Paid Ads,1,0.6,3,medium,"Hey there, evaluating this for our team. Appreciate your time.",0
+L0486,27.0,Education,Individual Contributor,0,Paid Ads,1,1.9,2,low,"To whom it may concern, we are looking to purchase. Let me know next steps.",0
+L0487,87.0,Other,Manager,500,Content Download,6,0.2,1,low,"Hello, decision maker here. Looking forward to hearing back.",1
+L0488,4.0,Retail,Manager,50000,Referral,15,0.7,0,low,"Hi team, our budget is approved. Appreciate your time.",1
+L0489,2092.0,Retail,Student,0,Organic Search,1,2.5,1,medium,"Hey there, checking feature compatibility.",1
+L0490,4.0,Other,Student,0,Referral,1,4.4,1,high,"Hello, not sure if we need this yet. Let me know next steps.",0
+L0491,5.0,Real Estate,Director,0,Content Download,1,4.2,1,low,"Hey there, just browsing.",0
+L0492,709.0,Education,Manager,0,Event,4,1.1,0,high,"Hello, want to understand pricing tiers.",0
+L0493,65.0,Retail,Manager,0,LinkedIn,2,4.1,2,low,"Hi team, checking feature compatibility. Let me know next steps.",0
+L0494,64.0,SaaS,Student,0,Paid Ads,1,0.3,4,medium,"Hey there, need a demo this week. Appreciate your time.",1
+L0495,2213.0,Retail,Manager,0,LinkedIn,1,0.8,0,low,"Hello, can you send more information.",0
+L0496,1793.0,Retail,Manager,0,Webinar,3,5.1,4,high,"Hey there, want to understand pricing tiers.",1
+L0497,182.0,Education,Manager,2000,Content Download,1,1.8,3,medium,"To whom it may concern, need a demo this week.",1
+L0498,4.0,Manufacturing,Individual Contributor,0,LinkedIn,10,2.0,1,high,"To whom it may concern, urgent requirement.",0
+L0499,2354.0,Manufacturing,Team Lead,0,Cold Outreach,1,2.8,0,medium,"Hi team, can we schedule a call this week. Looking forward to hearing back.",0
+L0500,165.0,Education,Director,0,LinkedIn,4,2.4,2,medium,"To whom it may concern, interested in learning more.",0
+L0501,5.0,Manufacturing,VP,500,Organic Search,10,3.5,0,low,"To whom it may concern, interested in learning more. Looking forward to hearing back.",1
+L0502,29.0,Other,VP,0,Organic Search,1,6.4,3,low,"Hello, following up on a previous conversation. Let me know next steps.",0
+L0503,495.0,Other,Student,2000,Organic Search,3,6.3,1,low,"Hello, can we schedule a call this week.",1
+L0504,80.0,Other,Manager,0,Webinar,8,3.0,1,high,"Hello, looking to switch from our current provider. Thanks!",0
+L0505,29.0,SaaS,Director,10000,Referral,3,4.4,0,high,"Hello, not sure if we need this yet. Let me know next steps.",1
+L0506,69.0,Logistics,Manager,10000,LinkedIn,4,3.7,0,high,"To whom it may concern, evaluating this for our team. Thanks!",1
+L0507,24.0,Real Estate,Individual Contributor,500,Organic Search,2,14.4,1,medium,"To whom it may concern, comparing vendors and want pricing.",1
+L0508,29.0,Other,Manager,500,LinkedIn,3,2.0,1,high,"Hi team, checking feature compatibility. Thanks!",1
+L0509,703.0,Retail,VP,500,LinkedIn,1,8.2,0,low,"Hey there, want to understand pricing tiers. Appreciate your time.",1
+L0510,22.0,Retail,VP,0,LinkedIn,3,3.8,3,low,"Hey there, checking feature compatibility. Thanks!",0
+L0511,9149.0,Logistics,Student,0,Referral,1,1.8,0,medium,"Hey there, following up on a previous conversation.",0
+L0512,194.0,Education,VP,50000,LinkedIn,1,0.2,2,high,"To whom it may concern, no budget allocated right now. Thanks!",0
+L0513,29.0,Finance,Team Lead,0,Organic Search,1,3.8,1,low,"Hey there, no budget allocated right now. Thanks!",0
+L0514,29.0,Manufacturing,Manager,0,Content Download,1,0.3,3,low,"Hello, evaluating this for our team. Appreciate your time.",0
+L0515,76.0,Education,Student,0,Content Download,5,0.2,0,medium,"Hey there, can we schedule a call this week.",0
+L0516,4.0,Manufacturing,Individual Contributor,0,Organic Search,9,5.4,2,high,"Hi team, evaluating this for our team.",0
+L0517,61.0,Retail,Team Lead,0,Referral,11,0.8,2,low,"To whom it may concern, looking to switch from our current provider. Looking forward to hearing back.",1
+L0518,177.0,Healthcare,Manager,50000,Referral,1,0.2,1,medium,"Hi team, no budget allocated right now. Looking forward to hearing back.",1
+L0519,199.0,E-commerce,Director,0,Referral,2,3.7,2,medium,"To whom it may concern, evaluating this for our team. Looking forward to hearing back.",0
+L0520,7030.0,Logistics,Manager,10000,LinkedIn,7,2.0,1,medium,"Hello, comparing vendors and want pricing.",1
+L0521,210.0,Manufacturing,Team Lead,0,Organic Search,1,2.2,2,medium,"Hey there, decision maker here. Thanks!",0
+L0522,20.0,E-commerce,Manager,0,LinkedIn,1,5.0,1,low,"Hello, comparing vendors and want pricing. Let me know next steps.",0
+L0523,179.0,Retail,Team Lead,0,LinkedIn,2,1.4,0,medium,"Hello, curious about your product. Let me know next steps.",0
+L0524,67.0,E-commerce,Manager,500,Paid Ads,1,0.3,1,medium,"Hey there, checking feature compatibility. Appreciate your time.",0
+L0525,71.0,E-commerce,Manager,0,Webinar,4,1.0,1,low,"Hi team, need a demo this week.",1
+L0526,21.0,Healthcare,VP,0,LinkedIn,1,3.7,1,medium,"To whom it may concern, looking to switch from our current provider. Appreciate your time.",1
+L0527,68.0,Finance,Other,50000,LinkedIn,2,0.8,1,low,"Hey there, no budget allocated right now. Looking forward to hearing back.",0
+L0528,2120.0,SaaS,Individual Contributor,500,Organic Search,8,2.2,1,medium,"Hello, ready to buy.",0
+L0529,70.0,SaaS,Manager,0,Referral,2,3.4,3,low,"To whom it may concern, want to understand pricing tiers. Thanks!",0
+L0530,4.0,SaaS,Team Lead,0,LinkedIn,7,0.4,0,medium,"To whom it may concern, maybe next year. Thanks!",0
+L0531,26.0,Manufacturing,Other,10000,Organic Search,1,2.8,2,high,"Hi team, we are looking to purchase. Looking forward to hearing back.",1
+L0532,565.0,Other,Manager,2000,LinkedIn,1,0.3,0,low,"Hi team, following up on a previous conversation. Looking forward to hearing back.",0
+L0533,669.0,Manufacturing,Manager,0,Referral,1,0.2,2,low,"To whom it may concern, can you send more information. Thanks!",0
+L0534,7708.0,Retail,Team Lead,500,Referral,1,2.1,3,low,"Hey there, can you send more information. Thanks!",1
+L0535,2335.0,E-commerce,Individual Contributor,0,Organic Search,1,2.3,0,medium,"Hello, urgent requirement. Appreciate your time.",0
+L0536,2164.0,Manufacturing,C-Level,500,Organic Search,3,3.4,2,low,"Hi team, need a demo this week. Looking forward to hearing back.",1
+L0537,694.0,Manufacturing,Other,0,Paid Ads,1,17.9,1,low,"Hello, following up on a previous conversation. Thanks!",0
+L0538,26.0,Other,Director,0,Paid Ads,1,7.0,1,medium,"To whom it may concern, checking feature compatibility.",0
+L0539,7801.0,Education,Director,2000,Webinar,2,3.2,4,medium,"To whom it may concern, interested in learning more. Let me know next steps.",1
+L0540,4.0,Healthcare,Manager,0,Referral,1,0.5,2,low,"To whom it may concern, want to understand pricing tiers. Looking forward to hearing back.",1
+L0541,4.0,Finance,Individual Contributor,10000,Webinar,4,1.9,1,medium,"Hey there, just researching options. Appreciate your time.",0
+L0542,215.0,Finance,Individual Contributor,500,LinkedIn,8,2.3,3,low,"Hey there, can we schedule a call this week. Looking forward to hearing back.",0
+L0543,78.0,Manufacturing,VP,0,Cold Outreach,5,1.1,2,high,"Hey there, we are looking to purchase. Looking forward to hearing back.",1
+L0544,80.0,Finance,Director,0,Event,5,3.1,1,low,"Hi team, interested in learning more. Appreciate your time.",0
+L0545,85.0,Manufacturing,Manager,0,Paid Ads,2,0.2,1,high,"To whom it may concern, want to understand pricing tiers.",0
+L0546,5.0,Manufacturing,VP,0,Referral,10,2.3,1,low,"Hey there, not sure if we need this yet. Looking forward to hearing back.",1
+L0547,233.0,Other,Team Lead,0,Organic Search,3,0.5,1,medium,"Hello, want to understand pricing tiers. Thanks!",1
+L0548,172.0,Logistics,Manager,0,Paid Ads,5,0.9,2,medium,"To whom it may concern, need a demo this week.",1
+L0549,638.0,Education,Manager,0,Organic Search,5,2.1,1,low,"To whom it may concern, checking feature compatibility.",0
+L0550,60.0,Finance,Student,0,Referral,1,7.7,0,medium,"Hi team, want to understand pricing tiers.",0
+L0551,79.0,Logistics,Student,0,Organic Search,1,0.9,0,low,"Hey there, not the right time for us. Let me know next steps.",0
+L0552,685.0,Other,C-Level,0,Paid Ads,1,0.3,1,medium,"Hi team, ready to buy.",0
+L0553,2053.0,Retail,Manager,0,Referral,5,1.8,3,low,"Hello, comparing vendors and want pricing. Thanks!",0
+L0554,24.0,Education,Manager,2000,Content Download,3,1.7,0,medium,"To whom it may concern, not the right time for us. Let me know next steps.",0
+L0555,1995.0,Finance,C-Level,0,Paid Ads,4,4.7,1,medium,"To whom it may concern, following up on a previous conversation. Let me know next steps.",1
+L0556,4.0,Retail,Team Lead,0,Paid Ads,14,0.6,1,low,"Hi team, can you send more information. Appreciate your time.",1
+L0557,9254.0,Healthcare,Manager,0,Webinar,1,3.1,0,low,"To whom it may concern, following up on a previous conversation. Appreciate your time.",1
+L0558,530.0,Other,Manager,0,Referral,1,2.1,2,high,"To whom it may concern, just researching options. Looking forward to hearing back.",0
+L0559,28.0,SaaS,Director,0,Content Download,1,14.5,0,high,"Hey there, checking feature compatibility. Let me know next steps.",1
+L0560,61.0,Finance,Director,0,Webinar,1,0.4,2,low,"Hi team, ready to buy. Appreciate your time.",0
+L0561,28.0,Education,Director,10000,Content Download,5,2.7,1,low,"Hi team, interested in learning more. Let me know next steps.",1
+L0562,79.0,Logistics,Manager,0,Organic Search,3,3.9,3,medium,"Hey there, we are looking to purchase. Appreciate your time.",0
+L0563,80.0,Healthcare,C-Level,0,Content Download,1,0.4,2,low,"To whom it may concern, need a demo this week. Looking forward to hearing back.",0
+L0564,172.0,Real Estate,Director,2000,Content Download,5,3.9,1,low,"To whom it may concern, can you send more information. Appreciate your time.",1
+L0565,83.0,E-commerce,Individual Contributor,500,Content Download,4,0.8,1,low,"Hello, decision maker here. Looking forward to hearing back.",0
+L0566,5.0,E-commerce,Student,0,LinkedIn,1,4.2,1,low,"To whom it may concern, student working on a project.",0
+L0567,177.0,Healthcare,Manager,10000,LinkedIn,2,6.7,3,low,"Hi team, want to understand pricing tiers. Let me know next steps.",1
+L0568,564.0,Manufacturing,VP,0,Cold Outreach,1,0.9,4,low,"To whom it may concern, can you send more information.",0
+L0569,5.0,Real Estate,Individual Contributor,0,Organic Search,1,0.6,3,low,"Hello, comparing vendors and want pricing. Appreciate your time.",1
+L0570,29.0,Education,Other,0,Organic Search,2,1.2,2,medium,"Hey there, student working on a project. Thanks!",0
+L0571,1799.0,E-commerce,Manager,2000,Referral,1,0.5,0,low,"To whom it may concern, just researching options.",0
+L0572,5.0,SaaS,Team Lead,500,Event,3,7.1,0,low,"Hello, want to understand pricing tiers. Let me know next steps.",0
+L0573,717.0,E-commerce,C-Level,0,Content Download,3,0.7,3,low,"To whom it may concern, just researching options.",0
+L0574,538.0,SaaS,Manager,0,Paid Ads,3,0.4,1,low,"Hi team, comparing vendors and want pricing. Appreciate your time.",0
+L0575,1786.0,Logistics,Other,2000,Referral,4,0.2,2,low,"Hello, comparing vendors and want pricing. Let me know next steps.",1
+L0576,6471.0,Healthcare,Student,0,Paid Ads,1,2.3,1,high,"Hey there, not the right time for us. Thanks!",1
+L0577,572.0,Other,Individual Contributor,0,Event,1,1.6,1,low,"Hey there, urgent requirement. Thanks!",1
+L0578,672.0,Manufacturing,Director,0,LinkedIn,1,0.8,1,low,"Hello, need a demo this week. Appreciate your time.",1
+L0579,5.0,Manufacturing,VP,0,Paid Ads,11,2.2,2,low,"Hi team, our budget is approved.",0
+L0580,25.0,Other,Director,0,Referral,11,1.4,1,low,"To whom it may concern, need a demo this week.",1
+L0581,21.0,Logistics,Team Lead,0,Referral,2,2.5,1,medium,"Hey there, just researching options. Appreciate your time.",0
+L0582,63.0,Retail,Director,2000,Referral,6,2.7,0,medium,"To whom it may concern, just browsing. Appreciate your time.",1
+L0583,172.0,Healthcare,C-Level,2000,Referral,1,3.3,0,medium,"To whom it may concern, no budget allocated right now. Thanks!",0
+L0584,29.0,Retail,VP,10000,Organic Search,5,0.2,1,medium,"Hello, checking feature compatibility. Thanks!",1
+L0585,187.0,Manufacturing,VP,0,LinkedIn,2,4.1,1,low,"To whom it may concern, need a demo this week. Let me know next steps.",1
+L0586,1953.0,Retail,VP,0,LinkedIn,13,3.5,0,low,"To whom it may concern, maybe next year.",0
+L0587,211.0,Retail,Individual Contributor,0,Cold Outreach,1,3.7,0,low,"To whom it may concern, need a demo this week. Thanks!",0
+L0588,74.0,Manufacturing,C-Level,0,LinkedIn,2,1.1,4,medium,"Hey there, comparing vendors and want pricing. Let me know next steps.",1
+L0589,5.0,Logistics,Student,0,Content Download,2,4.1,2,high,"Hi team, evaluating this for our team.",0
+L0590,677.0,Finance,Manager,0,Event,5,5.0,0,medium,"Hey there, interested in learning more. Appreciate your time.",0
+L0591,5.0,Other,Director,0,Paid Ads,1,2.3,0,low,"Hi team, just researching options. Thanks!",0
+L0592,82.0,Other,Individual Contributor,0,LinkedIn,1,0.5,1,medium,"Hello, following up on a previous conversation. Appreciate your time.",0
+L0593,22.0,Finance,Manager,500,Organic Search,4,5.7,1,high,"Hey there, evaluating this for our team. Let me know next steps.",0
+L0594,5.0,Finance,Individual Contributor,10000,LinkedIn,2,5.9,4,medium,"Hi team, comparing vendors and want pricing. Appreciate your time.",1
+L0595,25.0,Finance,Manager,0,Event,1,1.8,0,low,"To whom it may concern, curious about your product. Thanks!",1
+L0596,180.0,Retail,C-Level,0,Organic Search,1,0.4,2,low,"Hey there, evaluating this for our team. Appreciate your time.",1
+L0597,2369.0,Logistics,Manager,0,Organic Search,4,1.6,1,medium,"Hey there, following up on a previous conversation. Looking forward to hearing back.",1
+L0598,1693.0,Manufacturing,VP,2000,Webinar,2,8.7,0,medium,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0599,29.0,E-commerce,Individual Contributor,0,Event,1,1.7,1,low,"Hey there, can we schedule a call this week. Thanks!",1
+L0600,2163.0,Education,Team Lead,0,Webinar,12,0.2,2,medium,"To whom it may concern, just browsing. Let me know next steps.",1
+L0601,66.0,Other,Individual Contributor,0,Organic Search,2,8.4,0,high,"Hello, curious about your product. Let me know next steps.",0
+L0602,69.0,Manufacturing,Other,0,Organic Search,5,0.2,2,low,"To whom it may concern, not the right time for us. Looking forward to hearing back.",0
+L0603,185.0,Healthcare,Other,0,Content Download,2,5.6,1,low,"Hey there, want to understand pricing tiers. Thanks!",0
+L0604,643.0,Real Estate,C-Level,50000,LinkedIn,6,2.3,1,high,"Hello, following up on a previous conversation. Appreciate your time.",1
+L0605,213.0,Retail,Manager,2000,LinkedIn,6,1.4,1,high,"Hey there, urgent requirement. Appreciate your time.",1
+L0606,165.0,Logistics,Individual Contributor,10000,Organic Search,9,3.2,3,high,"Hello, checking feature compatibility. Looking forward to hearing back.",1
+L0607,71.0,Healthcare,Director,0,Content Download,1,3.4,0,low,"To whom it may concern, need a demo this week. Thanks!",0
+L0608,24.0,Retail,Individual Contributor,0,Cold Outreach,2,3.3,1,medium,"Hi team, just researching options. Let me know next steps.",0
+L0609,75.0,SaaS,Manager,0,Webinar,2,3.8,1,medium,"To whom it may concern, interested in learning more. Thanks!",0
+L0610,1934.0,Finance,VP,150000,Paid Ads,12,9.5,0,low,"Hello, ready to buy. Let me know next steps.",0
+L0611,25.0,Finance,Team Lead,0,Paid Ads,7,1.0,2,low,"To whom it may concern, following up on a previous conversation. Looking forward to hearing back.",0
+L0612,78.0,SaaS,Manager,10000,Paid Ads,1,2.3,1,low,"To whom it may concern, can you send more information. Let me know next steps.",1
+L0613,24.0,SaaS,Team Lead,0,Referral,2,2.3,0,low,"To whom it may concern, not the right time for us. Let me know next steps.",0
+L0614,76.0,SaaS,Director,10000,Paid Ads,6,8.8,0,medium,"Hey there, decision maker here.",1
+L0615,21.0,Manufacturing,VP,2000,Organic Search,6,0.6,1,medium,"To whom it may concern, interested in learning more. Thanks!",1
+L0616,79.0,E-commerce,C-Level,0,LinkedIn,3,9.9,2,high,"Hello, not sure if we need this yet. Thanks!",1
+L0617,22.0,Finance,Individual Contributor,0,LinkedIn,1,3.9,2,medium,"Hey there, not the right time for us. Looking forward to hearing back.",0
+L0618,1996.0,Manufacturing,Individual Contributor,0,Paid Ads,1,6.0,2,low,"Hi team, looking to switch from our current provider. Looking forward to hearing back.",1
+L0619,540.0,Real Estate,Manager,0,Event,1,0.3,0,medium,"Hello, checking feature compatibility. Thanks!",1
+L0620,75.0,Manufacturing,VP,0,Organic Search,1,2.8,0,low,"Hi team, ready to buy. Let me know next steps.",0
+L0621,1784.0,Real Estate,Director,0,Referral,1,3.3,2,high,"To whom it may concern, maybe next year.",1
+L0622,22.0,Logistics,Student,500,Organic Search,14,0.8,2,high,"Hi team, interested in learning more. Thanks!",0
+L0623,197.0,E-commerce,Individual Contributor,0,Organic Search,4,6.8,0,low,"To whom it may concern, can you send more information. Looking forward to hearing back.",0
+L0624,63.0,Other,Individual Contributor,0,Paid Ads,2,14.5,3,low,"Hi team, ready to buy. Thanks!",0
+L0625,85.0,Finance,Team Lead,0,Webinar,3,1.3,1,low,"Hey there, can you send more information. Let me know next steps.",0
+L0626,23.0,E-commerce,Manager,0,Referral,5,2.1,1,medium,"Hi team, evaluating this for our team. Thanks!",0
+L0627,5.0,Education,Individual Contributor,0,Organic Search,5,8.1,2,high,"Hello, interested in learning more.",0
+L0628,5.0,Healthcare,Individual Contributor,2000,Content Download,3,0.2,2,medium,"Hi team, checking feature compatibility. Looking forward to hearing back.",0
+L0629,5.0,Healthcare,Student,0,Organic Search,1,1.2,1,medium,"Hello, following up on a previous conversation.",0
+L0630,217.0,Real Estate,VP,500,Paid Ads,7,11.8,1,low,"Hey there, following up on a previous conversation. Appreciate your time.",1
+L0631,5.0,Healthcare,Student,0,Cold Outreach,5,2.8,3,high,"Hey there, not sure if we need this yet. Let me know next steps.",0
+L0632,4.0,E-commerce,Individual Contributor,0,Referral,3,2.2,0,medium,"Hello, maybe next year. Let me know next steps.",0
+L0633,207.0,Education,VP,0,Event,2,0.8,0,medium,"To whom it may concern, following up on a previous conversation. Looking forward to hearing back.",0
+L0634,69.0,SaaS,Manager,0,Content Download,10,1.1,3,medium,"To whom it may concern, our budget is approved. Appreciate your time.",0
+L0635,5.0,Finance,Manager,0,LinkedIn,7,2.8,2,medium,"To whom it may concern, urgent requirement. Appreciate your time.",1
+L0636,617.0,Healthcare,VP,0,LinkedIn,1,0.2,2,medium,"To whom it may concern, following up on a previous conversation. Let me know next steps.",1
+L0637,635.0,Other,C-Level,2000,Webinar,1,8.6,2,low,"Hello, evaluating this for our team. Let me know next steps.",1
+L0638,29.0,E-commerce,Student,0,Content Download,2,3.9,2,low,"Hello, evaluating this for our team. Appreciate your time.",0
+L0639,182.0,Healthcare,VP,0,Organic Search,1,0.2,0,high,"Hey there, looking to switch from our current provider. Looking forward to hearing back.",0
+L0640,69.0,E-commerce,Manager,0,LinkedIn,1,17.4,1,medium,"Hi team, interested in learning more. Looking forward to hearing back.",0
+L0641,81.0,Logistics,Individual Contributor,0,Webinar,1,0.5,2,medium,"Hey there, urgent requirement. Let me know next steps.",0
+L0642,84.0,Healthcare,C-Level,0,Paid Ads,3,9.0,1,low,"Hello, ready to buy. Appreciate your time.",0
+L0643,2219.0,Logistics,Manager,0,Referral,1,2.1,0,low,"To whom it may concern, not the right time for us. Let me know next steps.",0
+L0644,82.0,SaaS,Individual Contributor,10000,Paid Ads,1,1.9,2,low,"Hey there, interested in learning more.",0
+L0645,26.0,E-commerce,VP,0,Referral,4,2.2,2,high,"Hey there, following up on a previous conversation. Appreciate your time.",1
+L0646,512.0,SaaS,VP,0,Content Download,1,3.8,3,low,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0647,9400.0,E-commerce,Manager,50000,Webinar,9,1.5,3,high,"Hello, decision maker here.",1
+L0648,612.0,Retail,Manager,500,LinkedIn,2,0.7,3,low,"To whom it may concern, want to understand pricing tiers. Thanks!",1
+L0649,76.0,Healthcare,VP,0,Referral,1,0.4,3,high,"Hey there, evaluating this for our team. Looking forward to hearing back.",0
+L0650,684.0,Logistics,Director,0,Paid Ads,1,5.8,0,low,"Hi team, need a demo this week. Thanks!",1
+L0651,27.0,Real Estate,Manager,0,Referral,1,3.4,3,high,"To whom it may concern, no budget allocated right now. Looking forward to hearing back.",0
+L0652,77.0,Logistics,Student,0,Organic Search,2,3.5,4,medium,"Hey there, ready to buy. Looking forward to hearing back.",1
+L0653,87.0,Finance,VP,0,LinkedIn,3,0.9,4,medium,"Hello, checking feature compatibility. Appreciate your time.",1
+L0654,4.0,E-commerce,Team Lead,0,Paid Ads,4,3.6,3,medium,"Hey there, need a demo this week. Let me know next steps.",1
+L0655,5.0,Real Estate,Manager,0,Cold Outreach,1,0.8,0,high,"To whom it may concern, urgent requirement. Looking forward to hearing back.",0
+L0656,224.0,Logistics,Director,0,Paid Ads,1,1.0,1,medium,"To whom it may concern, evaluating this for our team.",0
+L0657,22.0,Healthcare,C-Level,0,Organic Search,2,8.6,1,high,"Hey there, no budget allocated right now.",1
+L0658,25.0,Finance,Manager,0,LinkedIn,11,7.0,3,low,"Hey there, checking feature compatibility. Thanks!",0
+L0659,82.0,Real Estate,Director,0,Webinar,1,1.3,1,medium,"Hey there, evaluating this for our team. Appreciate your time.",0
+L0660,79.0,Other,Individual Contributor,0,LinkedIn,2,0.6,2,low,"Hey there, curious about your product. Appreciate your time.",0
+L0661,585.0,Manufacturing,Director,500,LinkedIn,14,1.1,2,high,"Hey there, maybe next year. Let me know next steps.",1
+L0662,1689.0,Other,Individual Contributor,0,Paid Ads,1,4.7,1,high,"Hello, curious about your product.",0
+L0663,1935.0,SaaS,Director,0,LinkedIn,3,4.9,3,low,"Hello, can you send more information. Appreciate your time.",0
+L0664,86.0,Manufacturing,C-Level,0,Paid Ads,3,1.4,3,medium,"To whom it may concern, interested in learning more. Appreciate your time.",0
+L0665,7153.0,Healthcare,C-Level,500,Organic Search,2,2.0,0,medium,"Hello, our budget is approved. Looking forward to hearing back.",1
+L0666,66.0,Healthcare,Director,0,LinkedIn,1,3.3,1,medium,"To whom it may concern, looking to switch from our current provider. Let me know next steps.",1
+L0667,25.0,Logistics,Student,0,LinkedIn,3,1.5,2,high,"To whom it may concern, following up on a previous conversation.",1
+L0668,549.0,Real Estate,Director,0,Webinar,1,0.2,1,low,"To whom it may concern, decision maker here.",1
+L0669,61.0,SaaS,Manager,10000,Paid Ads,2,3.0,0,low,"Hi team, just browsing. Let me know next steps.",0
+L0670,187.0,Finance,Individual Contributor,0,Referral,6,9.3,3,medium,"Hello, just browsing.",0
+L0671,29.0,SaaS,Individual Contributor,150000,Paid Ads,1,0.4,1,high,"Hey there, maybe next year. Appreciate your time.",1
+L0672,21.0,E-commerce,Manager,500,Referral,12,0.7,2,high,"Hi team, interested in learning more. Looking forward to hearing back.",1
+L0673,5.0,Finance,Director,0,LinkedIn,3,0.2,2,medium,"Hello, not the right time for us. Appreciate your time.",0
+L0674,235.0,Education,Manager,0,Content Download,1,13.5,1,high,"To whom it may concern, checking feature compatibility.",0
+L0675,73.0,Retail,C-Level,10000,LinkedIn,1,1.3,1,low,"Hey there, need a demo this week. Let me know next steps.",1
+L0676,8746.0,Logistics,Individual Contributor,2000,Organic Search,2,3.6,2,medium,"Hey there, interested in learning more. Appreciate your time.",1
+L0677,26.0,E-commerce,Individual Contributor,500,Referral,1,0.2,0,low,"Hello, interested in learning more. Looking forward to hearing back.",1
+L0678,22.0,Manufacturing,VP,0,Organic Search,11,4.9,0,medium,"To whom it may concern, evaluating this for our team. Thanks!",0
+L0679,63.0,Retail,Director,500,Referral,2,1.3,1,low,"Hey there, can you send more information. Appreciate your time.",0
+L0680,66.0,E-commerce,Director,2000,Content Download,1,12.2,4,medium,"To whom it may concern, can we schedule a call this week. Looking forward to hearing back.",1
+L0681,572.0,E-commerce,Team Lead,0,Content Download,1,1.5,0,medium,"Hi team, our budget is approved. Let me know next steps.",1
+L0682,6459.0,SaaS,C-Level,0,Referral,2,1.2,0,low,"Hi team, just browsing. Thanks!",0
+L0683,77.0,Finance,Director,0,Organic Search,1,0.8,3,medium,"Hello, not the right time for us.",0
+L0684,4.0,Healthcare,Director,0,Webinar,6,1.8,2,low,"To whom it may concern, evaluating this for our team. Appreciate your time.",0
+L0685,5.0,Finance,Manager,0,Organic Search,1,5.1,2,low,"Hello, checking feature compatibility. Thanks!",0
+L0686,76.0,Real Estate,Individual Contributor,0,LinkedIn,6,4.6,0,medium,"Hi team, maybe next year.",0
+L0687,20.0,Finance,Manager,0,LinkedIn,1,5.9,1,medium,"To whom it may concern, checking feature compatibility. Appreciate your time.",0
+L0688,664.0,SaaS,Individual Contributor,0,Webinar,1,10.2,1,low,"Hello, comparing vendors and want pricing. Looking forward to hearing back.",1
+L0689,592.0,E-commerce,Team Lead,10000,Webinar,1,1.1,1,low,"Hello, not sure if we need this yet. Looking forward to hearing back.",0
+L0690,553.0,Education,Student,0,Paid Ads,1,2.0,1,low,"To whom it may concern, comparing vendors and want pricing. Let me know next steps.",0
+L0691,25.0,Manufacturing,Other,0,Content Download,8,0.7,3,high,"Hey there, checking feature compatibility.",0
+L0692,76.0,Real Estate,Team Lead,500,Referral,1,3.6,3,low,"To whom it may concern, following up on a previous conversation.",1
+L0693,25.0,E-commerce,Director,0,LinkedIn,3,7.8,3,low,"Hey there, urgent requirement. Appreciate your time.",0
+L0694,630.0,Other,VP,2000,Content Download,1,4.5,3,low,"Hey there, want to understand pricing tiers.",1
+L0695,642.0,Other,Manager,0,Cold Outreach,2,2.3,2,high,"Hello, ready to buy. Looking forward to hearing back.",0
+L0696,2393.0,E-commerce,Individual Contributor,0,Organic Search,2,5.7,1,medium,"Hey there, want to understand pricing tiers. Let me know next steps.",0
+L0697,5.0,Healthcare,VP,500,LinkedIn,1,0.5,5,medium,"Hello, urgent requirement.",1
+L0698,25.0,Real Estate,VP,0,Referral,5,2.4,2,high,"Hello, looking to switch from our current provider.",0
+L0699,2243.0,Real Estate,Director,0,Webinar,1,5.0,2,medium,"Hello, maybe next year. Appreciate your time.",1
+L0700,233.0,Retail,Individual Contributor,0,Organic Search,1,0.2,2,medium,"Hello, want to understand pricing tiers. Appreciate your time.",0
+L0701,4.0,Manufacturing,Manager,0,Paid Ads,8,2.8,2,medium,"Hello, student working on a project. Looking forward to hearing back.",0
+L0702,229.0,Logistics,VP,50000,Organic Search,4,1.0,1,low,"Hi team, following up on a previous conversation. Looking forward to hearing back.",1
+L0703,80.0,SaaS,Director,0,Organic Search,1,4.1,2,medium,"Hello, checking feature compatibility. Thanks!",1
+L0704,217.0,Real Estate,Individual Contributor,0,Organic Search,1,11.2,1,medium,"To whom it may concern, decision maker here. Appreciate your time.",0
+L0705,2360.0,Logistics,Team Lead,500,Paid Ads,9,6.1,1,low,"To whom it may concern, looking to switch from our current provider. Appreciate your time.",1
+L0706,84.0,Healthcare,Individual Contributor,0,Content Download,11,1.5,0,low,"Hi team, interested in learning more. Thanks!",1
+L0707,198.0,Manufacturing,Team Lead,0,Cold Outreach,5,6.5,3,low,"Hey there, we are looking to purchase. Thanks!",1
+L0708,20.0,Retail,Individual Contributor,0,Organic Search,9,6.7,2,high,"Hello, no budget allocated right now. Appreciate your time.",0
+L0709,187.0,Other,Team Lead,0,Organic Search,10,0.5,1,high,"Hi team, checking feature compatibility.",0
+L0710,75.0,E-commerce,Manager,0,Cold Outreach,2,1.1,1,medium,"Hey there, our budget is approved.",1
+L0711,214.0,SaaS,Individual Contributor,2000,Content Download,6,3.0,2,low,"Hello, checking feature compatibility. Appreciate your time.",1
+L0712,60.0,E-commerce,Manager,10000,Cold Outreach,1,0.8,0,low,"Hey there, curious about your product. Let me know next steps.",0
+L0713,77.0,Logistics,Director,0,Event,3,12.0,2,low,"Hey there, evaluating this for our team. Let me know next steps.",0
+L0714,5.0,Logistics,VP,0,Organic Search,1,2.8,0,high,"Hello, ready to buy. Thanks!",1
+L0715,2174.0,Other,Individual Contributor,0,Referral,7,2.8,2,medium,"To whom it may concern, evaluating this for our team. Thanks!",1
+L0716,162.0,Other,Student,0,Referral,3,4.5,3,high,"Hello, need a demo this week. Thanks!",1
+L0717,5.0,SaaS,Director,0,Paid Ads,9,5.4,2,low,"Hey there, just browsing.",0
+L0718,73.0,Retail,VP,0,LinkedIn,1,0.6,0,high,"Hey there, want to understand pricing tiers. Looking forward to hearing back.",0
+L0719,643.0,Manufacturing,Manager,0,Referral,4,2.0,2,low,"Hey there, following up on a previous conversation.",0
+L0720,663.0,E-commerce,Director,0,LinkedIn,1,1.1,1,low,"To whom it may concern, student working on a project. Let me know next steps.",1
+L0721,5.0,Manufacturing,VP,500,LinkedIn,9,4.6,1,medium,"Hello, need a demo this week. Thanks!",1
+L0722,20.0,Healthcare,Individual Contributor,0,Cold Outreach,1,0.9,1,high,"Hello, evaluating this for our team. Appreciate your time.",0
+L0723,221.0,Logistics,Individual Contributor,0,Paid Ads,3,0.7,1,low,"Hey there, student working on a project. Appreciate your time.",0
+L0724,5.0,Real Estate,C-Level,0,Referral,10,0.2,3,medium,"Hi team, can you send more information. Let me know next steps.",0
+L0725,9033.0,Real Estate,Manager,0,Referral,1,1.8,1,high,"Hey there, decision maker here. Looking forward to hearing back.",1
+L0726,1888.0,Logistics,Manager,0,Referral,10,5.3,0,low,"Hey there, checking feature compatibility.",1
+L0727,171.0,SaaS,C-Level,0,Paid Ads,4,2.0,3,high,"To whom it may concern, not sure if we need this yet. Looking forward to hearing back.",0
+L0728,27.0,E-commerce,Student,0,Paid Ads,14,1.0,1,medium,"To whom it may concern, following up on a previous conversation. Thanks!",0
+L0729,27.0,Real Estate,Team Lead,0,Paid Ads,12,0.2,0,low,"To whom it may concern, want to understand pricing tiers. Looking forward to hearing back.",0
+L0730,619.0,Education,Team Lead,0,Organic Search,6,0.9,1,high,"Hey there, our budget is approved.",0
+L0731,5.0,Other,Manager,500,Content Download,2,2.0,2,high,"To whom it may concern, want to understand pricing tiers. Looking forward to hearing back.",0
+L0732,2310.0,SaaS,C-Level,50000,Referral,6,1.4,2,high,"Hi team, interested in learning more. Appreciate your time.",1
+L0733,7979.0,SaaS,Manager,0,Content Download,5,4.7,1,high,"Hello, not sure if we need this yet. Appreciate your time.",0
+L0734,2314.0,Logistics,Team Lead,2000,LinkedIn,1,4.1,2,medium,"To whom it may concern, we are looking to purchase. Thanks!",1
+L0735,21.0,Healthcare,Director,0,LinkedIn,3,0.5,2,low,"Hello, no budget allocated right now. Looking forward to hearing back.",1
+L0736,76.0,E-commerce,Manager,0,LinkedIn,1,4.6,3,high,"Hey there, urgent requirement. Let me know next steps.",1
+L0737,197.0,Education,Director,500,LinkedIn,2,1.3,4,medium,"Hi team, want to understand pricing tiers. Appreciate your time.",0
+L0738,708.0,Manufacturing,Individual Contributor,50000,Referral,1,1.4,0,medium,"To whom it may concern, want to understand pricing tiers. Let me know next steps.",1
+L0739,9316.0,E-commerce,Manager,0,Referral,1,4.8,3,low,"Hello, just researching options. Appreciate your time.",1
+L0740,70.0,E-commerce,Team Lead,0,Cold Outreach,1,0.2,1,high,"Hello, want to understand pricing tiers.",0
+L0741,20.0,Logistics,VP,0,LinkedIn,1,2.3,1,low,"Hi team, we are looking to purchase. Looking forward to hearing back.",1
+L0742,75.0,E-commerce,VP,0,LinkedIn,1,1.8,2,medium,"Hello, maybe next year. Appreciate your time.",0
+L0743,80.0,E-commerce,Manager,500,Cold Outreach,3,0.2,1,medium,"To whom it may concern, curious about your product. Let me know next steps.",0
+L0744,5.0,E-commerce,VP,0,LinkedIn,5,4.4,4,low,"Hey there, interested in learning more. Looking forward to hearing back.",1
+L0745,206.0,Manufacturing,VP,2000,Content Download,1,10.7,0,high,"To whom it may concern, need a demo this week. Thanks!",1
+L0746,2072.0,Healthcare,Director,10000,Referral,9,6.9,2,high,"Hi team, interested in learning more.",0
+L0747,76.0,Healthcare,Manager,0,Organic Search,9,4.9,0,high,"Hey there, checking feature compatibility. Thanks!",0
+L0748,611.0,Healthcare,Manager,0,Organic Search,1,3.2,2,medium,"To whom it may concern, maybe next year. Thanks!",0
+L0749,2029.0,E-commerce,Manager,0,Referral,2,7.9,1,low,"Hello, interested in learning more. Let me know next steps.",0
+L0750,8491.0,Other,Director,2000,LinkedIn,3,4.1,0,low,"Hey there, checking feature compatibility. Appreciate your time.",0
+L0751,82.0,Education,Team Lead,0,Content Download,2,8.7,0,low,"Hello, student working on a project. Looking forward to hearing back.",0
+L0752,2055.0,E-commerce,Student,0,Referral,3,1.8,2,high,"Hey there, want to understand pricing tiers. Let me know next steps.",0
+L0753,4.0,Manufacturing,Individual Contributor,0,Organic Search,9,0.7,0,low,"Hello, comparing vendors and want pricing. Appreciate your time.",0
+L0754,22.0,Manufacturing,Other,0,Paid Ads,5,1.7,1,low,"Hello, just researching options. Appreciate your time.",0
+L0755,496.0,Real Estate,Individual Contributor,0,Content Download,13,1.9,2,medium,"Hello, ready to buy. Appreciate your time.",1
+L0756,169.0,Other,Student,0,Cold Outreach,14,0.2,1,low,"Hi team, ready to buy. Looking forward to hearing back.",0
+L0757,25.0,Education,Manager,2000,Referral,2,0.6,2,high,"To whom it may concern, want to understand pricing tiers.",0
+L0758,66.0,Real Estate,Director,0,Cold Outreach,1,2.2,3,medium,"Hello, urgent requirement. Appreciate your time.",1
+L0759,204.0,E-commerce,Team Lead,0,Organic Search,5,1.2,1,medium,"Hi team, just researching options. Let me know next steps.",0
+L0760,188.0,Manufacturing,Team Lead,0,Referral,4,1.7,0,low,"Hi team, comparing vendors and want pricing. Let me know next steps.",1
+L0761,670.0,Real Estate,Other,0,LinkedIn,9,3.7,1,low,"Hey there, decision maker here.",0
+L0762,28.0,Real Estate,Director,0,Paid Ads,2,1.3,1,low,"To whom it may concern, maybe next year. Let me know next steps.",1
+L0763,9556.0,Retail,Director,0,Referral,5,2.7,2,high,"Hello, not the right time for us. Looking forward to hearing back.",1
+L0764,24.0,E-commerce,VP,0,Event,1,3.6,1,high,"Hi team, no budget allocated right now.",0
+L0765,21.0,Finance,Director,0,LinkedIn,13,2.6,4,high,"Hey there, need a demo this week. Appreciate your time.",1
+L0766,5.0,Other,Team Lead,0,Cold Outreach,1,2.4,1,high,"Hey there, interested in learning more. Appreciate your time.",0
+L0767,21.0,Finance,VP,0,Event,1,4.2,1,low,"Hello, interested in learning more. Let me know next steps.",0
+L0768,24.0,Real Estate,VP,0,Content Download,1,0.3,2,medium,"To whom it may concern, ready to buy.",1
+L0769,499.0,Other,Individual Contributor,0,Referral,3,0.5,0,low,"Hey there, we are looking to purchase. Thanks!",0
+L0770,637.0,E-commerce,Manager,500,Referral,7,0.8,0,medium,"Hello, we are looking to purchase. Let me know next steps.",0
+L0771,1661.0,Healthcare,Manager,0,LinkedIn,1,3.8,1,low,"Hey there, can you send more information.",0
+L0772,229.0,Retail,Director,500,Cold Outreach,2,0.6,1,low,"Hello, our budget is approved. Looking forward to hearing back.",1
+L0773,184.0,Healthcare,Manager,0,Webinar,1,7.9,0,high,"Hi team, our budget is approved. Let me know next steps.",1
+L0774,2287.0,Education,Individual Contributor,0,LinkedIn,7,1.1,2,high,"Hey there, looking to switch from our current provider.",1
+L0775,212.0,E-commerce,Manager,0,Content Download,1,3.3,4,medium,"Hi team, no budget allocated right now. Appreciate your time.",0
+L0776,22.0,Logistics,C-Level,0,Content Download,4,3.2,3,low,"Hey there, not the right time for us. Let me know next steps.",0
+L0777,25.0,Logistics,VP,0,LinkedIn,1,0.2,4,medium,"Hey there, student working on a project. Thanks!",0
+L0778,8648.0,Manufacturing,Student,0,Referral,2,2.5,0,medium,"Hi team, not sure if we need this yet. Thanks!",1
+L0779,20.0,Retail,Individual Contributor,0,Cold Outreach,11,2.8,2,medium,"Hi team, just researching options. Let me know next steps.",0
+L0780,489.0,Finance,Manager,0,Organic Search,1,0.4,3,medium,"To whom it may concern, just researching options. Looking forward to hearing back.",1
+L0781,661.0,Real Estate,Individual Contributor,0,Content Download,1,0.3,0,low,"Hello, want to understand pricing tiers. Let me know next steps.",0
+L0782,61.0,Retail,Manager,0,Referral,1,0.4,3,medium,"Hello, maybe next year. Looking forward to hearing back.",0
+L0783,2048.0,Finance,Team Lead,0,Event,6,0.2,1,low,"Hey there, maybe next year. Looking forward to hearing back.",0
+L0784,28.0,E-commerce,Individual Contributor,500,Organic Search,6,2.3,1,medium,"Hi team, urgent requirement.",1
+L0785,77.0,SaaS,Manager,50000,Cold Outreach,2,4.1,0,low,"Hello, want to understand pricing tiers.",1
+L0786,2220.0,SaaS,Manager,0,Webinar,3,0.5,2,high,"Hi team, maybe next year. Appreciate your time.",0
+L0787,27.0,Manufacturing,Team Lead,0,Referral,1,6.0,1,medium,"Hey there, evaluating this for our team. Let me know next steps.",1
+L0788,6974.0,Retail,Director,2000,Paid Ads,7,4.3,1,low,"Hi team, can we schedule a call this week. Looking forward to hearing back.",1
+L0789,5.0,Finance,Team Lead,50000,Content Download,3,2.8,2,medium,"Hey there, no budget allocated right now.",0
+L0790,6690.0,Finance,Team Lead,0,LinkedIn,1,0.7,1,low,"Hey there, can you send more information.",1
+L0791,88.0,Logistics,Manager,0,LinkedIn,5,7.0,2,low,"Hello, want to understand pricing tiers. Thanks!",0
+L0792,5.0,SaaS,Manager,0,Webinar,2,1.7,0,medium,"Hi team, maybe next year. Thanks!",0
+L0793,72.0,Retail,Director,50000,Referral,6,2.8,0,medium,"Hi team, urgent requirement. Looking forward to hearing back.",1
+L0794,68.0,SaaS,Individual Contributor,0,Organic Search,2,0.6,2,low,"Hey there, maybe next year. Let me know next steps.",0
+L0795,695.0,Finance,Other,500,Organic Search,1,6.8,1,low,"Hello, following up on a previous conversation. Appreciate your time.",0
+L0796,176.0,Logistics,VP,0,Organic Search,3,0.4,0,low,"Hello, we are looking to purchase. Looking forward to hearing back.",0
+L0797,662.0,E-commerce,Director,0,Event,1,6.4,0,high,"Hello, interested in learning more.",1
+L0798,25.0,Real Estate,C-Level,0,Referral,1,3.3,0,medium,"To whom it may concern, urgent requirement. Let me know next steps.",1
+L0799,4.0,Other,Other,0,Organic Search,4,0.2,0,medium,"Hello, interested in learning more. Appreciate your time.",0
+L0800,88.0,E-commerce,Director,2000,Organic Search,11,1.1,1,high,"To whom it may concern, we are looking to purchase. Thanks!",1
+L0801,5.0,Finance,Team Lead,0,Paid Ads,1,5.9,1,low,"Hey there, evaluating this for our team. Looking forward to hearing back.",0
+L0802,6863.0,Real Estate,Individual Contributor,0,Referral,1,1.0,2,low,"Hey there, just browsing. Appreciate your time.",0
+L0803,221.0,Manufacturing,Individual Contributor,0,Referral,1,3.9,2,high,"Hi team, curious about your product. Thanks!",0
+L0804,1960.0,Healthcare,Director,500,Organic Search,2,4.2,2,medium,"Hello, ready to buy. Let me know next steps.",1
+L0805,7702.0,Healthcare,Director,0,Webinar,3,4.7,1,medium,"To whom it may concern, checking feature compatibility. Looking forward to hearing back.",1
+L0806,1936.0,Real Estate,Director,2000,LinkedIn,2,1.5,0,medium,"Hey there, ready to buy. Thanks!",1
+L0807,69.0,Logistics,Individual Contributor,500,LinkedIn,4,0.9,3,low,"To whom it may concern, no budget allocated right now. Looking forward to hearing back.",1
+L0808,238.0,E-commerce,Individual Contributor,0,LinkedIn,2,8.0,2,medium,"Hello, ready to buy. Looking forward to hearing back.",0
+L0809,84.0,Other,C-Level,500,Content Download,1,2.9,0,low,"Hello, just researching options. Looking forward to hearing back.",1
+L0810,2295.0,Healthcare,VP,0,LinkedIn,1,3.3,0,low,"Hello, not sure if we need this yet. Looking forward to hearing back.",0
+L0811,1646.0,Real Estate,Other,0,Referral,4,0.6,2,high,"Hi team, following up on a previous conversation. Looking forward to hearing back.",1
+L0812,24.0,Manufacturing,Manager,0,Cold Outreach,2,8.5,1,high,"Hi team, want to understand pricing tiers. Appreciate your time.",0
+L0813,4.0,Logistics,Other,0,Paid Ads,8,3.4,1,high,"Hello, not the right time for us. Let me know next steps.",0
+L0814,5.0,Logistics,Individual Contributor,500,LinkedIn,1,0.5,3,low,"Hello, ready to buy. Let me know next steps.",0
+L0815,506.0,SaaS,Team Lead,2000,Event,1,6.9,0,low,"Hello, just researching options. Thanks!",0
+L0816,679.0,Finance,Individual Contributor,0,Referral,2,1.7,4,medium,"Hey there, maybe next year. Let me know next steps.",0
+L0817,205.0,Other,VP,10000,Content Download,2,0.9,3,low,"Hey there, following up on a previous conversation. Let me know next steps.",1
+L0818,62.0,SaaS,Individual Contributor,0,Organic Search,4,7.5,2,low,"Hello, not sure if we need this yet. Appreciate your time.",0
+L0819,213.0,Healthcare,C-Level,0,Cold Outreach,4,1.9,2,high,"Hey there, not sure if we need this yet. Let me know next steps.",0
+L0820,190.0,SaaS,Individual Contributor,50000,Referral,6,1.3,0,low,"Hi team, checking feature compatibility. Thanks!",0
+L0821,22.0,Other,Individual Contributor,0,Paid Ads,1,7.5,0,medium,"To whom it may concern, looking to switch from our current provider. Appreciate your time.",0
+L0822,87.0,SaaS,Individual Contributor,10000,Paid Ads,1,2.9,2,high,"To whom it may concern, maybe next year. Thanks!",1
+L0823,544.0,Education,Manager,0,Referral,1,5.1,1,low,"Hello, comparing vendors and want pricing. Looking forward to hearing back.",0
+L0824,7589.0,Manufacturing,Individual Contributor,0,Event,3,4.8,2,high,"Hello, can you send more information. Let me know next steps.",1
+L0825,21.0,Other,Student,0,Organic Search,1,1.1,2,low,"Hey there, comparing vendors and want pricing. Appreciate your time.",0
+L0826,61.0,Real Estate,Team Lead,500,Paid Ads,3,4.4,2,medium,"To whom it may concern, not the right time for us. Let me know next steps.",0
+L0827,4.0,E-commerce,VP,0,Paid Ads,1,3.0,3,high,"To whom it may concern, our budget is approved. Thanks!",1
+L0828,62.0,Real Estate,Manager,0,Organic Search,7,2.0,2,low,"Hello, curious about your product.",1
+L0829,5.0,SaaS,Manager,0,Referral,2,3.7,3,low,"Hey there, checking feature compatibility. Appreciate your time.",1
+L0830,4.0,Retail,Manager,0,Content Download,5,0.7,1,high,"Hey there, can you send more information.",0
+L0831,80.0,Retail,Team Lead,0,Paid Ads,2,3.0,1,low,"To whom it may concern, urgent requirement. Looking forward to hearing back.",0
+L0832,21.0,Healthcare,Individual Contributor,0,Webinar,1,2.5,5,medium,"Hey there, interested in learning more.",0
+L0833,5.0,Finance,Manager,0,Content Download,1,1.9,0,low,"Hey there, we are looking to purchase. Let me know next steps.",0
+L0834,6767.0,Logistics,C-Level,0,Organic Search,13,8.5,0,low,"Hey there, decision maker here.",1
+L0835,177.0,Finance,Student,500,Webinar,2,4.7,2,high,"Hi team, need a demo this week. Thanks!",1
+L0836,700.0,Finance,VP,0,LinkedIn,6,0.3,0,low,"Hi team, evaluating this for our team. Thanks!",0
+L0837,238.0,Other,Student,0,Content Download,1,10.9,3,medium,"Hey there, looking to switch from our current provider. Thanks!",0
+L0838,698.0,Healthcare,Individual Contributor,0,Content Download,6,0.4,0,low,"Hey there, want to understand pricing tiers. Looking forward to hearing back.",0
+L0839,7673.0,Other,Team Lead,0,Content Download,11,4.9,3,low,"Hey there, we are looking to purchase.",1
+L0840,191.0,Other,VP,0,Referral,1,1.1,0,high,"Hello, student working on a project. Appreciate your time.",1
+L0841,5.0,Retail,Individual Contributor,500,Cold Outreach,6,1.9,1,high,"Hello, evaluating this for our team. Appreciate your time.",0
+L0842,20.0,SaaS,Individual Contributor,0,Organic Search,1,1.9,1,medium,"Hi team, ready to buy. Thanks!",1
+L0843,65.0,Other,VP,500,Referral,1,0.4,1,high,"Hi team, curious about your product.",0
+L0844,718.0,Logistics,C-Level,0,Webinar,7,5.6,6,low,"Hey there, interested in learning more.",1
+L0845,1680.0,Finance,Individual Contributor,0,Organic Search,1,1.5,1,high,"Hey there, want to understand pricing tiers. Thanks!",1
+L0846,4.0,Education,VP,0,Referral,3,1.0,0,high,"Hi team, just researching options. Thanks!",1
+L0847,29.0,Other,Other,0,Organic Search,8,1.1,2,low,"Hi team, need a demo this week.",0
+L0848,86.0,Education,Other,0,Event,1,6.5,1,medium,"Hey there, ready to buy. Appreciate your time.",0
+L0849,20.0,Other,Team Lead,0,Content Download,14,1.7,0,medium,"Hey there, interested in learning more. Looking forward to hearing back.",0
+L0850,27.0,Education,Individual Contributor,0,LinkedIn,1,5.7,1,medium,"Hello, want to understand pricing tiers. Appreciate your time.",0
+L0851,81.0,Logistics,Manager,0,Event,6,0.5,1,medium,"Hello, just browsing.",0
+L0852,63.0,Other,Individual Contributor,150000,LinkedIn,4,8.0,1,high,"Hello, just browsing.",1
+L0853,72.0,Healthcare,Other,0,Referral,8,0.6,1,high,"Hey there, checking feature compatibility. Looking forward to hearing back.",1
+L0854,4.0,Healthcare,Team Lead,2000,LinkedIn,1,0.8,0,high,"Hi team, want to understand pricing tiers.",1
+L0855,28.0,Real Estate,Manager,2000,Paid Ads,15,4.8,2,low,"Hi team, following up on a previous conversation. Thanks!",1
+L0856,28.0,Other,Manager,0,Content Download,6,4.3,1,medium,"Hello, just browsing.",0
+L0857,1815.0,E-commerce,Manager,2000,LinkedIn,1,1.0,0,low,"Hello, checking feature compatibility. Looking forward to hearing back.",1
+L0858,2081.0,E-commerce,Director,2000,Referral,4,0.2,0,low,"Hey there, comparing vendors and want pricing. Looking forward to hearing back.",1
+L0859,64.0,Healthcare,Director,2000,Organic Search,1,1.5,0,low,"Hey there, interested in learning more. Appreciate your time.",1
+L0860,228.0,SaaS,Manager,2000,Referral,8,0.2,3,medium,"Hello, evaluating this for our team. Thanks!",1
+L0861,28.0,E-commerce,Manager,0,Organic Search,5,3.6,2,medium,"Hey there, urgent requirement. Let me know next steps.",1
+L0862,84.0,SaaS,Director,0,Webinar,1,4.7,0,high,"To whom it may concern, we are looking to purchase. Appreciate your time.",1
+L0863,2065.0,Real Estate,Director,0,LinkedIn,2,14.3,3,medium,"To whom it may concern, need a demo this week. Appreciate your time.",1
+L0864,24.0,Real Estate,Manager,500,Organic Search,3,0.9,2,low,"To whom it may concern, evaluating this for our team. Let me know next steps.",0
+L0865,695.0,Logistics,Other,0,Organic Search,1,5.8,1,low,"Hello, comparing vendors and want pricing. Appreciate your time.",0
+L0866,222.0,E-commerce,Individual Contributor,2000,LinkedIn,1,2.5,3,high,"Hey there, we are looking to purchase. Let me know next steps.",1
+L0867,61.0,Education,Team Lead,0,Organic Search,10,0.2,2,low,"Hi team, no budget allocated right now. Let me know next steps.",0
+L0868,89.0,Education,Manager,0,Paid Ads,5,4.3,1,low,"To whom it may concern, want to understand pricing tiers. Thanks!",0
+L0869,7903.0,E-commerce,Individual Contributor,0,Referral,3,0.3,2,low,"Hi team, following up on a previous conversation. Looking forward to hearing back.",0
+L0870,6951.0,Other,Team Lead,2000,Referral,1,3.5,0,medium,"Hi team, can we schedule a call this week. Appreciate your time.",1
+L0871,7781.0,Healthcare,Team Lead,0,Paid Ads,6,4.6,0,high,"Hello, looking to switch from our current provider. Let me know next steps.",0
+L0872,7496.0,E-commerce,Director,0,LinkedIn,6,0.5,1,low,"Hello, just browsing. Thanks!",0
+L0873,517.0,Real Estate,Director,0,Webinar,7,0.9,1,low,"Hey there, not the right time for us. Looking forward to hearing back.",0
+L0874,560.0,Manufacturing,Team Lead,0,Organic Search,7,1.3,2,low,"Hi team, want to understand pricing tiers. Let me know next steps.",1
+L0875,2200.0,Real Estate,Individual Contributor,0,LinkedIn,9,1.1,2,medium,"To whom it may concern, decision maker here. Thanks!",0
+L0876,26.0,SaaS,Individual Contributor,2000,Content Download,1,2.7,0,medium,"Hi team, urgent requirement. Appreciate your time.",1
+L0877,72.0,E-commerce,Other,0,Organic Search,1,0.7,4,high,"To whom it may concern, our budget is approved. Thanks!",1
+L0878,7790.0,E-commerce,Manager,0,Webinar,7,1.8,1,medium,"Hello, just researching options. Thanks!",1
+L0879,2049.0,Manufacturing,Other,0,Referral,1,0.6,1,medium,"To whom it may concern, not sure if we need this yet. Let me know next steps.",1
+L0880,89.0,Manufacturing,Individual Contributor,500,Cold Outreach,1,5.1,1,low,"To whom it may concern, checking feature compatibility. Appreciate your time.",0
+L0881,21.0,Manufacturing,Individual Contributor,150000,Paid Ads,1,0.7,0,medium,"To whom it may concern, interested in learning more. Thanks!",1
+L0882,26.0,Education,Director,0,Referral,1,0.3,2,low,"Hey there, maybe next year. Thanks!",1
+L0883,61.0,Logistics,Individual Contributor,0,Content Download,1,1.2,0,low,"Hey there, just researching options. Appreciate your time.",0
+L0884,2245.0,Logistics,Director,0,Webinar,1,12.1,2,high,"Hello, evaluating this for our team. Looking forward to hearing back.",0
+L0885,25.0,Other,Manager,500,Event,2,2.8,0,high,"Hello, interested in learning more. Let me know next steps.",1
+L0886,4.0,E-commerce,Director,0,Webinar,1,1.1,0,medium,"To whom it may concern, just browsing.",0
+L0887,20.0,Finance,Manager,0,Content Download,1,0.9,0,medium,"Hi team, not the right time for us. Appreciate your time.",0
+L0888,4.0,Retail,Manager,2000,Webinar,4,6.4,2,medium,"To whom it may concern, maybe next year.",1
+L0889,653.0,Finance,Team Lead,0,Organic Search,13,5.0,0,low,"Hey there, checking feature compatibility. Let me know next steps.",0
+L0890,63.0,Real Estate,Individual Contributor,50000,Content Download,1,0.9,0,high,"Hello, just researching options. Let me know next steps.",0
+L0891,2110.0,Logistics,Manager,0,Organic Search,1,3.6,2,low,"Hello, want to understand pricing tiers. Thanks!",0
+L0892,78.0,Finance,Individual Contributor,50000,Paid Ads,1,0.9,2,low,"Hi team, need a demo this week. Appreciate your time.",1
+L0893,218.0,E-commerce,Director,50000,Paid Ads,1,1.3,3,low,"Hello, looking to switch from our current provider. Thanks!",1
+L0894,674.0,Other,Individual Contributor,0,Referral,4,4.3,2,low,"Hey there, our budget is approved. Let me know next steps.",0
+L0895,1915.0,E-commerce,Director,0,Referral,1,0.8,1,medium,"To whom it may concern, maybe next year.",0
+L0896,195.0,Education,Individual Contributor,0,Cold Outreach,1,0.3,0,low,"To whom it may concern, evaluating this for our team. Let me know next steps.",0
+L0897,27.0,Other,Individual Contributor,0,Webinar,1,3.9,2,medium,"To whom it may concern, not the right time for us. Let me know next steps.",0
+L0898,77.0,Real Estate,Individual Contributor,2000,Webinar,3,0.5,2,medium,"Hello, need a demo this week.",1
+L0899,513.0,Other,Individual Contributor,0,Referral,1,0.5,0,medium,"Hi team, following up on a previous conversation. Let me know next steps.",0
+L0900,5.0,Other,Student,0,Content Download,4,7.8,3,low,"Hey there, interested in learning more.",0
+L0901,22.0,Education,Director,0,LinkedIn,10,4.1,2,low,"Hey there, maybe next year. Appreciate your time.",0
+L0902,23.0,Logistics,VP,0,Organic Search,1,3.2,3,low,"Hi team, can we schedule a call this week. Thanks!",0
+L0903,78.0,Manufacturing,Team Lead,2000,Content Download,1,1.3,2,low,"Hello, checking feature compatibility.",0
+L0904,595.0,Other,VP,50000,Paid Ads,3,4.8,0,high,"Hi team, checking feature compatibility. Appreciate your time.",1
+L0905,21.0,Education,Manager,150000,Event,6,2.0,2,low,"Hi team, curious about your product. Appreciate your time.",1
+L0906,77.0,Manufacturing,Team Lead,0,Paid Ads,1,0.2,0,high,"Hi team, just browsing. Looking forward to hearing back.",0
+L0907,64.0,Manufacturing,Team Lead,0,Content Download,1,4.3,0,low,"Hey there, our budget is approved. Appreciate your time.",0
+L0908,69.0,E-commerce,Manager,50000,Organic Search,1,5.8,2,medium,"Hello, comparing vendors and want pricing. Looking forward to hearing back.",0
+L0909,1667.0,Logistics,Director,0,Referral,8,2.2,1,high,"Hey there, evaluating this for our team. Appreciate your time.",1
+L0910,8064.0,Other,Manager,0,Cold Outreach,1,0.6,4,low,"Hello, not sure if we need this yet. Appreciate your time.",0
+L0911,213.0,Finance,Director,0,Cold Outreach,6,2.4,1,low,"To whom it may concern, checking feature compatibility.",0
+L0912,201.0,Education,Other,0,Referral,1,2.0,2,high,"Hello, we are looking to purchase. Let me know next steps.",1
+L0913,2291.0,Manufacturing,Individual Contributor,2000,Cold Outreach,8,2.4,2,high,"To whom it may concern, following up on a previous conversation. Thanks!",1
+L0914,86.0,Retail,Manager,0,Content Download,2,1.3,2,high,"Hi team, following up on a previous conversation. Thanks!",0
+L0915,70.0,Finance,Team Lead,10000,Organic Search,1,1.0,1,low,"Hi team, curious about your product. Thanks!",0
+L0916,28.0,SaaS,Manager,0,Content Download,3,1.0,4,high,"Hi team, can we schedule a call this week. Looking forward to hearing back.",1
+L0917,527.0,Finance,Director,0,Referral,5,2.9,1,high,"Hey there, no budget allocated right now. Appreciate your time.",1
+L0918,27.0,Retail,Manager,0,Organic Search,10,1.3,2,medium,"Hi team, looking to switch from our current provider. Let me know next steps.",0
+L0919,62.0,Finance,Manager,0,Content Download,4,6.1,1,high,"To whom it may concern, urgent requirement.",1
+L0920,238.0,Logistics,Director,0,LinkedIn,4,4.0,0,high,"To whom it may concern, want to understand pricing tiers.",0
+L0921,72.0,Retail,Individual Contributor,2000,Event,4,2.4,0,low,"Hey there, urgent requirement. Thanks!",1
+L0922,72.0,Manufacturing,C-Level,0,Webinar,3,1.8,3,high,"Hey there, not sure if we need this yet. Let me know next steps.",0
+L0923,174.0,Real Estate,Manager,150000,Content Download,2,20.3,1,medium,"Hello, we are looking to purchase.",1
+L0924,29.0,Finance,Team Lead,0,LinkedIn,3,7.4,3,medium,"Hello, curious about your product. Thanks!",0
+L0925,636.0,Manufacturing,Director,50000,Organic Search,2,3.6,1,low,"Hi team, maybe next year. Let me know next steps.",1
+L0926,65.0,Logistics,Student,0,Event,1,0.2,1,low,"Hello, want to understand pricing tiers.",1
+L0927,651.0,SaaS,Student,500,Event,1,0.8,1,medium,"Hey there, want to understand pricing tiers.",0
+L0928,7059.0,Manufacturing,VP,0,LinkedIn,1,0.2,0,medium,"To whom it may concern, no budget allocated right now. Appreciate your time.",1
+L0929,174.0,Education,Team Lead,500,Event,11,0.2,1,high,"Hey there, can we schedule a call this week. Thanks!",1
+L0930,706.0,Logistics,Individual Contributor,10000,Paid Ads,1,0.2,1,low,"To whom it may concern, our budget is approved.",1
+L0931,1712.0,E-commerce,Team Lead,0,LinkedIn,1,1.2,0,low,"Hey there, we are looking to purchase.",1
+L0932,71.0,Other,Individual Contributor,0,Cold Outreach,2,1.1,1,low,"Hey there, our budget is approved. Let me know next steps.",1
+L0933,85.0,Logistics,Student,0,Event,12,5.5,1,medium,"Hey there, interested in learning more. Looking forward to hearing back.",0
+L0934,5.0,Education,Manager,10000,Content Download,3,5.5,0,high,"Hey there, no budget allocated right now. Looking forward to hearing back.",1
+L0935,29.0,Finance,Manager,0,Paid Ads,4,5.5,1,high,"Hello, student working on a project. Let me know next steps.",0
+L0936,81.0,Other,Director,0,Organic Search,2,5.3,0,medium,"Hey there, maybe next year. Thanks!",1
+L0937,238.0,SaaS,VP,0,Organic Search,4,3.9,2,medium,"Hey there, checking feature compatibility. Looking forward to hearing back.",1
+L0938,22.0,Real Estate,VP,0,Paid Ads,1,0.6,2,medium,"To whom it may concern, checking feature compatibility. Let me know next steps.",0
+L0939,5.0,Other,Director,50000,Paid Ads,1,2.8,2,medium,"Hello, following up on a previous conversation. Looking forward to hearing back.",1
+L0940,178.0,Finance,Individual Contributor,150000,Referral,1,0.8,1,medium,"To whom it may concern, decision maker here. Looking forward to hearing back.",1
+L0941,29.0,Retail,VP,500,LinkedIn,1,2.3,3,high,"Hello, no budget allocated right now.",0
+L0942,26.0,Healthcare,VP,0,Organic Search,2,6.6,2,medium,"Hi team, evaluating this for our team. Appreciate your time.",0
+L0943,4.0,Healthcare,Manager,0,Event,1,1.1,2,medium,"Hello, no budget allocated right now. Looking forward to hearing back.",0
+L0944,1635.0,E-commerce,Team Lead,0,LinkedIn,2,2.3,0,medium,"Hey there, want to understand pricing tiers. Thanks!",0
+L0945,28.0,Manufacturing,Individual Contributor,0,Organic Search,23,6.2,1,low,"Hey there, checking feature compatibility. Looking forward to hearing back.",0
+L0946,28.0,Manufacturing,Individual Contributor,500,Paid Ads,1,2.9,4,high,"To whom it may concern, our budget is approved. Let me know next steps.",1
+L0947,583.0,Logistics,Manager,0,LinkedIn,1,3.0,0,low,"Hi team, interested in learning more. Appreciate your time.",1
+L0948,25.0,Finance,C-Level,0,Organic Search,17,3.2,1,low,"Hi team, following up on a previous conversation. Appreciate your time.",0
+L0949,1747.0,Retail,Director,0,Organic Search,1,7.5,1,high,"To whom it may concern, no budget allocated right now. Let me know next steps.",0
+L0950,2237.0,Healthcare,Individual Contributor,0,Paid Ads,1,0.3,2,low,"Hello, student working on a project. Looking forward to hearing back.",0
+L0951,685.0,Real Estate,Manager,0,Webinar,9,4.2,1,low,"To whom it may concern, following up on a previous conversation. Thanks!",0
+L0952,231.0,Education,Manager,0,Content Download,1,0.4,3,low,"Hi team, student working on a project. Appreciate your time.",0
+L0953,202.0,Education,Manager,0,Organic Search,3,0.9,1,low,"Hey there, need a demo this week. Let me know next steps.",0
+L0954,160.0,SaaS,Individual Contributor,0,Event,3,3.4,1,high,"Hey there, can we schedule a call this week. Thanks!",1
+L0955,81.0,Healthcare,Student,0,Organic Search,1,3.7,1,low,"To whom it may concern, need a demo this week. Let me know next steps.",1
+L0956,199.0,Healthcare,Individual Contributor,10000,Organic Search,3,1.9,2,medium,"To whom it may concern, looking to switch from our current provider. Appreciate your time.",1
+L0957,2046.0,Real Estate,Director,10000,LinkedIn,1,7.4,1,low,"To whom it may concern, checking feature compatibility. Let me know next steps.",1
+L0958,1843.0,SaaS,Individual Contributor,0,Organic Search,8,0.7,2,high,"Hello, decision maker here. Looking forward to hearing back.",1
+L0959,84.0,SaaS,Individual Contributor,0,Referral,1,4.3,0,medium,"Hello, urgent requirement. Let me know next steps.",1
+L0960,72.0,SaaS,Manager,0,Event,7,0.5,0,high,"Hello, want to understand pricing tiers. Looking forward to hearing back.",0
+L0961,555.0,Manufacturing,Other,0,Webinar,1,0.4,0,high,"Hi team, need a demo this week. Appreciate your time.",1
+L0962,2303.0,Retail,Manager,0,LinkedIn,1,0.2,1,low,"Hey there, following up on a previous conversation. Thanks!",0
+L0963,4.0,E-commerce,Team Lead,0,Paid Ads,2,2.4,2,medium,"Hey there, just researching options. Looking forward to hearing back.",1
+L0964,4.0,Logistics,Individual Contributor,0,LinkedIn,2,1.6,1,high,"Hey there, not the right time for us. Appreciate your time.",0
+L0965,4.0,Healthcare,Individual Contributor,2000,Cold Outreach,2,2.8,2,medium,"To whom it may concern, evaluating this for our team. Looking forward to hearing back.",0
+L0966,201.0,Finance,Director,500,Organic Search,3,2.7,2,low,"To whom it may concern, need a demo this week. Let me know next steps.",1
+L0967,26.0,Finance,Individual Contributor,500,Referral,1,6.8,1,low,"Hello, comparing vendors and want pricing. Thanks!",0
+L0968,69.0,SaaS,Individual Contributor,10000,LinkedIn,6,0.6,2,high,"Hello, following up on a previous conversation. Let me know next steps.",1
+L0969,520.0,Education,Student,0,Paid Ads,1,0.4,4,low,"To whom it may concern, interested in learning more. Looking forward to hearing back.",0
+L0970,509.0,Retail,Director,0,LinkedIn,6,1.1,0,medium,"Hi team, just researching options. Let me know next steps.",1
+L0971,29.0,SaaS,Individual Contributor,150000,Organic Search,1,1.2,3,low,"Hi team, just researching options. Appreciate your time.",0
+L0972,20.0,Logistics,VP,2000,Paid Ads,19,3.4,1,low,"Hi team, looking to switch from our current provider.",1
+L0973,21.0,Manufacturing,Individual Contributor,500,Organic Search,2,0.2,1,high,"Hello, can you send more information. Thanks!",0
+L0974,525.0,SaaS,Individual Contributor,10000,Content Download,8,8.3,2,medium,"To whom it may concern, no budget allocated right now. Let me know next steps.",1
+L0975,68.0,Retail,Director,0,Webinar,1,4.1,1,low,"Hello, evaluating this for our team. Appreciate your time.",0
+L0976,8260.0,E-commerce,Individual Contributor,10000,Organic Search,13,1.9,1,low,"Hi team, decision maker here. Looking forward to hearing back.",1
+L0977,5.0,E-commerce,Manager,0,Organic Search,3,0.9,1,medium,"To whom it may concern, ready to buy. Thanks!",0
+L0978,77.0,Other,Manager,0,Organic Search,1,1.9,1,medium,"Hey there, curious about your product.",0
+L0979,237.0,Finance,Individual Contributor,500,Organic Search,2,1.0,0,medium,"To whom it may concern, urgent requirement. Looking forward to hearing back.",1
+L0980,4.0,Healthcare,VP,150000,Paid Ads,8,0.2,2,low,"To whom it may concern, we are looking to purchase. Thanks!",1
+L0981,2179.0,Logistics,Director,10000,LinkedIn,2,4.6,1,high,"Hello, evaluating this for our team. Let me know next steps.",1
+L0982,236.0,SaaS,Manager,0,Webinar,1,0.9,2,low,"Hi team, not sure if we need this yet.",0
+L0983,1833.0,Logistics,Team Lead,2000,LinkedIn,1,9.9,0,low,"Hi team, student working on a project.",1
+L0984,87.0,E-commerce,Individual Contributor,0,Paid Ads,7,0.4,3,high,"Hey there, not sure if we need this yet. Thanks!",0
+L0985,65.0,Logistics,Director,0,Organic Search,3,0.6,0,low,"Hey there, no budget allocated right now. Appreciate your time.",0
+L0986,5.0,SaaS,Team Lead,0,Cold Outreach,2,5.9,0,low,"Hello, ready to buy. Let me know next steps.",1
+L0987,29.0,Manufacturing,Manager,0,LinkedIn,9,18.2,5,medium,"Hey there, evaluating this for our team. Appreciate your time.",0
+L0988,6511.0,E-commerce,Other,10000,Content Download,5,2.2,0,medium,"Hi team, not sure if we need this yet. Let me know next steps.",0
+L0989,526.0,Healthcare,C-Level,500,Paid Ads,1,5.5,1,high,"Hey there, want to understand pricing tiers. Looking forward to hearing back.",1
+L0990,85.0,Logistics,Student,0,Referral,2,4.2,0,low,"Hi team, no budget allocated right now. Looking forward to hearing back.",0
+L0991,699.0,Education,Team Lead,0,LinkedIn,15,5.3,2,low,"Hi team, need a demo this week. Appreciate your time.",1
+L0992,25.0,Real Estate,Team Lead,0,Organic Search,1,0.3,3,medium,"Hey there, can you send more information. Appreciate your time.",0
+L0993,75.0,Logistics,C-Level,0,Organic Search,3,0.2,0,low,"Hello, looking to switch from our current provider. Let me know next steps.",1
+L0994,28.0,Healthcare,Individual Contributor,0,Referral,16,4.4,3,high,"Hello, just researching options. Let me know next steps.",0
+L0995,530.0,Real Estate,Director,0,Paid Ads,10,0.5,2,low,"To whom it may concern, following up on a previous conversation.",0
+L0996,21.0,Logistics,Individual Contributor,0,Paid Ads,1,2.3,2,high,"To whom it may concern, student working on a project. Looking forward to hearing back.",0
+L0997,237.0,Other,Team Lead,50000,Webinar,1,1.1,2,low,"Hello, just researching options. Appreciate your time.",0
+L0998,23.0,Logistics,VP,0,Event,1,3.3,2,medium,"To whom it may concern, not sure if we need this yet. Appreciate your time.",0
+L0999,5.0,SaaS,C-Level,0,Referral,2,1.9,1,low,"Hey there, ready to buy. Looking forward to hearing back.",1
+L1000,608.0,SaaS,Manager,0,LinkedIn,4,1.0,0,low,"Hello, following up on a previous conversation. Looking forward to hearing back.",0

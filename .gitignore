@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Model / output artifacts (regenerate with train_model.py / cli.py)
+models/*.joblib
+scored_leads*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

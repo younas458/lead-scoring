@@ -1,0 +1,32 @@
+{
+  "accuracy": 0.65,
+  "precision": 0.6154,
+  "recall": 0.6154,
+  "f1": 0.6154,
+  "roc_auc": 0.7188,
+  "confusion_matrix": [
+    [
+      74,
+      35
+    ],
+    [
+      35,
+      56
+    ]
+  ],
+  "n_train": 800,
+  "n_test": 200,
+  "feature_importances": {
+    "company_size_clean": 0.1681,
+    "engagement_score": 0.1215,
+    "time_on_site_min": 0.1165,
+    "message_len": 0.1134,
+    "title_rank": 0.1116,
+    "budget_usd": 0.105,
+    "has_budget": 0.0977,
+    "pages_visited": 0.0662,
+    "urgency_rank": 0.0566,
+    "email_opens": 0.0435,
+    "message_is_empty": 0.0
+  }
+}
